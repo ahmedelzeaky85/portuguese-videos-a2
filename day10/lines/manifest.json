@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 10,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "pt-a2-day10-s01",
+   "pt": "Você viu o Pedro? Sim, eu vi ele ontem.",
+   "ar": "هل رأيت بيدرو؟ نعم، رأيته أمس.",
+   "bytes": 132141
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "pt-a2-day10-s02",
+   "pt": "E a Maria? Eu também vi ela no shopping.",
+   "ar": "وماريا؟ رأيتها أيضاً في المول.",
+   "bytes": 121965
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "pt-a2-day10-s03",
+   "pt": "Eu preciso do carregador. Você pode me emprestar ele?",
+   "ar": "أحتاج الشاحن. هل يمكنك أن تعيرني إياه؟",
+   "bytes": 133485
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "pt-a2-day10-s04",
+   "pt": "Onde estão as minhas chaves? Deixei elas na mesa.",
+   "ar": "أين مفاتيحي؟ تركتها على الطاولة.",
+   "bytes": 139629
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "pt-a2-day10-s05",
+   "pt": "O João não atendeu. Eu vou ligar para ele de novo.",
+   "ar": "لم يجب جواو. سأتصل به مرة أخرى.",
+   "bytes": 141165
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "pt-a2-day10-s06",
+   "pt": "Esse livro é muito bom. Eu li ele em duas noites.",
+   "ar": "هذا الكتاب جيد جداً. قرأته في ليلتين.",
+   "bytes": 165741
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "pt-a2-day10-s07",
+   "pt": "Eu não conheço esse filme. Você pode me falar dele?",
+   "ar": "لا أعرف هذا الفيلم. هل يمكنك أن تحدّثني عنه؟",
+   "bytes": 130989
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "pt-a2-day10-s08",
+   "pt": "A minha irmã precisa de ajuda. Eu vou ajudar ela.",
+   "ar": "أختي تحتاج مساعدة. سأساعدها.",
+   "bytes": 143469
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "pt-a2-day10-s09",
+   "pt": "Essas flores são para você. Eu comprei elas hoje.",
+   "ar": "هذه الزهور لك. اشتريتها اليوم.",
+   "bytes": 133101
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "pt-a2-day10-s10",
+   "pt": "Obrigado! Vou colocar elas na sala.",
+   "ar": "شكراً! سأضعها في الصالون.",
+   "bytes": 110445
+  }
+ ]
+}
