@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "pt-a2-day26-s01",
+   "pt": "Você já viu essa série nova?",
+   "ar": "هل رأيت هذا المسلسل الجديد؟",
+   "bytes": 82605
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "pt-a2-day26-s02",
+   "pt": "Vi os dois primeiros episódios ontem.",
+   "ar": "رأيت الحلقتين الأوليين أمس.",
+   "bytes": 93549
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "pt-a2-day26-s03",
+   "pt": "A história é lenta, mas prende a atenção.",
+   "ar": "القصة بطيئة، لكنها تجذب الانتباه.",
+   "bytes": 117549
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "pt-a2-day26-s04",
+   "pt": "Eu prefiro comédia a drama.",
+   "ar": "أفضّل الكوميديا على الدراما.",
+   "bytes": 97773
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "pt-a2-day26-s05",
+   "pt": "O filme ganhou um prêmio no ano passado.",
+   "ar": "فاز الفيلم بجائزة في العام الماضي.",
+   "bytes": 98733
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "pt-a2-day26-s06",
+   "pt": "Que tipo de música você escuta?",
+   "ar": "أي نوع من الموسيقى تسمع؟",
+   "bytes": 83949
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "pt-a2-day26-s07",
+   "pt": "Eu escuto samba e música brasileira antiga.",
+   "ar": "أسمع السامبا والموسيقى البرازيلية القديمة.",
+   "bytes": 125805
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "pt-a2-day26-s08",
+   "pt": "A trilha sonora desse filme é ótima.",
+   "ar": "موسيقى هذا الفيلم رائعة.",
+   "bytes": 108909
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "pt-a2-day26-s09",
+   "pt": "Vamos ao cinema na quinta?",
+   "ar": "هل نذهب إلى السينما يوم الخميس؟",
+   "bytes": 76461
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "pt-a2-day26-s10",
+   "pt": "Os ingressos são mais baratos de terça.",
+   "ar": "التذاكر أرخص يوم الثلاثاء.",
+   "bytes": 99693
+  }
+ ]
+}
