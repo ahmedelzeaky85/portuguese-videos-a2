@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "pt-a2-day05-s01",
+   "pt": "Você já foi a Portugal?",
+   "ar": "هل سافرت إلى البرتغال من قبل؟",
+   "bytes": 73581
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "pt-a2-day05-s02",
+   "pt": "Sim, eu já fui a Lisboa duas vezes.",
+   "ar": "نعم، سافرت إلى لشبونة مرتين.",
+   "bytes": 102189
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "pt-a2-day05-s03",
+   "pt": "Eu nunca comi bacalhau, mas quero provar.",
+   "ar": "لم آكل سمك الباكالياو قط، لكنني أريد أن أجرّبه.",
+   "bytes": 107949
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "pt-a2-day05-s04",
+   "pt": "Você já andou de avião?",
+   "ar": "هل ركبت الطائرة من قبل؟",
+   "bytes": 67629
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "pt-a2-day05-s05",
+   "pt": "Sim, já andei muitas vezes.",
+   "ar": "نعم، ركبتها مرات كثيرة.",
+   "bytes": 87405
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "pt-a2-day05-s06",
+   "pt": "Eu nunca vi o mar de perto.",
+   "ar": "لم أرَ البحر عن قرب قط.",
+   "bytes": 83949
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "pt-a2-day05-s07",
+   "pt": "Você já falou com um português?",
+   "ar": "هل تحدّثت مع برتغالي من قبل؟",
+   "bytes": 77805
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "pt-a2-day05-s08",
+   "pt": "Já, eu falei com um turista de Lisboa.",
+   "ar": "نعم، تحدّثت مع سائح من لشبونة.",
+   "bytes": 102189
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "pt-a2-day05-s09",
+   "pt": "Eu nunca escrevi uma carta em português.",
+   "ar": "لم أكتب رسالة بالبرتغالية قط.",
+   "bytes": 96621
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "pt-a2-day05-s10",
+   "pt": "Você já perdeu um voo?",
+   "ar": "هل فوّتت رحلة طائرة من قبل؟",
+   "bytes": 66861
+  }
+ ]
+}
