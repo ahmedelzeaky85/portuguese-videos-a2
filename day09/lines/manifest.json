@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "pt-a2-day09-s01",
+   "pt": "Para chegar à estação, siga sempre em frente.",
+   "ar": "للوصول إلى المحطة، امشِ دائماً إلى الأمام.",
+   "bytes": 134829
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "pt-a2-day09-s02",
+   "pt": "Depois vire à direita no semáforo.",
+   "ar": "بعد ذلك اتجه يميناً عند الإشارة.",
+   "bytes": 109101
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "pt-a2-day09-s03",
+   "pt": "Não atravesse aqui, é perigoso.",
+   "ar": "لا تعبر من هنا، هذا خطر.",
+   "bytes": 109485
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "pt-a2-day09-s04",
+   "pt": "Você deveria descansar um pouco.",
+   "ar": "يجب أن ترتاح قليلاً.",
+   "bytes": 109101
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "pt-a2-day09-s05",
+   "pt": "Se eu fosse você, eu falaria com ele.",
+   "ar": "لو كنت مكانك، لكنت تكلمت معه.",
+   "bytes": 113901
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "pt-a2-day09-s06",
+   "pt": "É melhor você chegar cedo.",
+   "ar": "من الأفضل أن تصل مبكراً.",
+   "bytes": 89901
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "pt-a2-day09-s07",
+   "pt": "Não se preocupe, vai dar tudo certo.",
+   "ar": "لا تقلق، كل شيء سيكون على ما يرام.",
+   "bytes": 114669
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "pt-a2-day09-s08",
+   "pt": "Tente falar mais devagar.",
+   "ar": "حاول أن تتكلم أبطأ.",
+   "bytes": 92589
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "pt-a2-day09-s09",
+   "pt": "Você não deveria comer tanto açúcar.",
+   "ar": "لا يجب أن تأكل كل هذا السكر.",
+   "bytes": 112941
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "pt-a2-day09-s10",
+   "pt": "Faça como eu: comece pelo mais fácil.",
+   "ar": "افعل مثلي: ابدأ بالأسهل.",
+   "bytes": 118701
+  }
+ ]
+}
