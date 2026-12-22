@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "pt-a2-day29-s01",
+   "pt": "O carnaval é a festa mais famosa do Brasil.",
+   "ar": "الكرنفال أشهر احتفال في البرازيل.",
+   "bytes": 124653
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "pt-a2-day29-s02",
+   "pt": "Nós vamos sair no bloco este ano.",
+   "ar": "سنشارك في موكب الشارع هذا العام.",
+   "bytes": 89517
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "pt-a2-day29-s03",
+   "pt": "Na festa junina tem música e comida típica.",
+   "ar": "في احتفال يونيو توجد موسيقى وأكل تقليدي.",
+   "bytes": 123117
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "pt-a2-day29-s04",
+   "pt": "As pessoas dançam a noite inteira.",
+   "ar": "الناس يرقصون طوال الليل.",
+   "bytes": 99885
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "pt-a2-day29-s05",
+   "pt": "Você conhece alguma festa daqui?",
+   "ar": "هل تعرف أي احتفال هنا؟",
+   "bytes": 86445
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "pt-a2-day29-s06",
+   "pt": "No fim do ano a família toda se encontra.",
+   "ar": "في نهاية العام تجتمع العائلة كلها.",
+   "bytes": 115245
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "pt-a2-day29-s07",
+   "pt": "Eles decoram a rua com luzes.",
+   "ar": "يزيّنون الشارع بالأضواء.",
+   "bytes": 99693
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "pt-a2-day29-s08",
+   "pt": "Eu levo um prato típico para a festa.",
+   "ar": "سأحمل طبقاً تقليدياً إلى الحفل.",
+   "bytes": 100461
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "pt-a2-day29-s09",
+   "pt": "A festa começa tarde e termina de manhã.",
+   "ar": "الحفل يبدأ متأخراً وينتهي في الصباح.",
+   "bytes": 124461
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "pt-a2-day29-s10",
+   "pt": "É uma tradição que passa de pai para filho.",
+   "ar": "إنه تقليد ينتقل من الأب إلى الابن.",
+   "bytes": 112941
+  }
+ ]
+}
