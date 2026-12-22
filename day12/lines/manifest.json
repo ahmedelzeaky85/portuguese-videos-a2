@@ -1,0 +1,368 @@
+{
+ "level": "a2",
+ "day": 12,
+ "count": 40,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "pt-a2-day12-s01",
+   "speaker": "S",
+   "pt": "Oi! Você já viu os dois apartamentos?",
+   "ar": "أهلاً! هل رأيت الشقتين بالفعل؟",
+   "bytes": 24429
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "pt-a2-day12-s02",
+   "speaker": "A",
+   "pt": "Já vi os dois ontem à tarde.",
+   "ar": "رأيتهما أمس بعد الظهر.",
+   "bytes": 17901
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "pt-a2-day12-s03",
+   "speaker": "S",
+   "pt": "E qual é melhor, o do centro ou o da praia?",
+   "ar": "وأيّهما أفضل، شقة الوسط أم شقة الشاطئ؟",
+   "bytes": 26349
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "pt-a2-day12-s04",
+   "speaker": "A",
+   "pt": "O da praia é mais bonito, mas é bem menor.",
+   "ar": "شقة الشاطئ أجمل، لكنها أصغر بكثير.",
+   "bytes": 26349
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "pt-a2-day12-s05",
+   "speaker": "S",
+   "pt": "Menor quanto? Tem quantos quartos?",
+   "ar": "أصغر كم؟ كم غرفة فيها؟",
+   "bytes": 21549
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "pt-a2-day12-s06",
+   "speaker": "A",
+   "pt": "Só um quarto, e o do centro tem três.",
+   "ar": "غرفة واحدة فقط، وشقة الوسط فيها ثلاث.",
+   "bytes": 25965
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "pt-a2-day12-s07",
+   "speaker": "S",
+   "pt": "Então o do centro é mais prático para a família.",
+   "ar": "إذن شقة الوسط أعملي للعائلة.",
+   "bytes": 23085
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "pt-a2-day12-s08",
+   "speaker": "A",
+   "pt": "É, e também é mais perto do trabalho.",
+   "ar": "نعم، وهي أيضاً أقرب إلى العمل.",
+   "bytes": 20781
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "pt-a2-day12-s09",
+   "speaker": "S",
+   "pt": "E o preço? Qual é mais barato?",
+   "ar": "وماذا عن السعر؟ أيّهما أرخص؟",
+   "bytes": 18285
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "pt-a2-day12-s10",
+   "speaker": "A",
+   "pt": "O da praia é mais barato, mas tem menos transporte.",
+   "ar": "شقة الشاطئ أرخص، لكن المواصلات فيها أقل.",
+   "bytes": 30381
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "pt-a2-day12-s11",
+   "speaker": "S",
+   "pt": "Quanto tempo leva para chegar ao centro?",
+   "ar": "كم يستغرق الوصول إلى الوسط؟",
+   "bytes": 20205
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "pt-a2-day12-s12",
+   "speaker": "A",
+   "pt": "Da praia, quase uma hora de ônibus.",
+   "ar": "من الشاطئ، حوالي ساعة بالحافلة.",
+   "bytes": 25005
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "pt-a2-day12-s13",
+   "speaker": "S",
+   "pt": "Nossa, é muito mais longe do que eu pensava.",
+   "ar": "يا إلهي، إنها أبعد بكثير مما كنت أظن.",
+   "bytes": 24429
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "pt-a2-day12-s14",
+   "speaker": "A",
+   "pt": "E do centro são só quinze minutos a pé.",
+   "ar": "ومن الوسط خمس عشرة دقيقة فقط على القدم.",
+   "bytes": 25005
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "pt-a2-day12-s15",
+   "speaker": "S",
+   "pt": "E o barulho? O centro é mais barulhento, não é?",
+   "ar": "وماذا عن الضجيج؟ الوسط أكثر ضجيجاً، أليس كذلك؟",
+   "bytes": 29229
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "pt-a2-day12-s16",
+   "speaker": "A",
+   "pt": "Muito mais. A praia é bem mais tranquila.",
+   "ar": "أكثر بكثير. الشاطئ أهدأ بكثير.",
+   "bytes": 28269
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "pt-a2-day12-s17",
+   "speaker": "S",
+   "pt": "Eu prefiro silêncio, mas preciso de escola perto.",
+   "ar": "أنا أفضّل الهدوء، لكنني أحتاج مدرسة قريبة.",
+   "bytes": 28845
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "pt-a2-day12-s18",
+   "speaker": "A",
+   "pt": "A escola do centro é a melhor da cidade.",
+   "ar": "مدرسة الوسط هي الأفضل في المدينة.",
+   "bytes": 23085
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "pt-a2-day12-s19",
+   "speaker": "S",
+   "pt": "Sério? É melhor do que a escola da praia?",
+   "ar": "حقاً؟ هل هي أفضل من مدرسة الشاطئ؟",
+   "bytes": 28269
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "pt-a2-day12-s20",
+   "speaker": "A",
+   "pt": "Dizem que sim. E os professores são mais experientes.",
+   "ar": "يقولون ذلك. والمدرّسون فيها أكثر خبرة.",
+   "bytes": 24429
+  },
+  {
+   "line": 21,
+   "file": "day12-line021.mp3",
+   "sentence_id": "pt-a2-day12-s21",
+   "speaker": "S",
+   "pt": "E os vizinhos? Como são as pessoas lá?",
+   "ar": "وماذا عن الجيران؟ كيف الناس هناك؟",
+   "bytes": 24429
+  },
+  {
+   "line": 22,
+   "file": "day12-line022.mp3",
+   "sentence_id": "pt-a2-day12-s22",
+   "speaker": "A",
+   "pt": "No centro, as pessoas são mais velhas e mais calmas.",
+   "ar": "في الوسط، الناس أكبر سناً وأكثر هدوءاً.",
+   "bytes": 33069
+  },
+  {
+   "line": 23,
+   "file": "day12-line023.mp3",
+   "sentence_id": "pt-a2-day12-s23",
+   "speaker": "S",
+   "pt": "Na praia tem mais crianças?",
+   "ar": "هل يوجد في الشاطئ أطفال أكثر؟",
+   "bytes": 16365
+  },
+  {
+   "line": 24,
+   "file": "day12-line024.mp3",
+   "sentence_id": "pt-a2-day12-s24",
+   "speaker": "A",
+   "pt": "Tem, e os vizinhos são mais simpáticos.",
+   "ar": "نعم، والجيران أكثر ودّاً.",
+   "bytes": 22509
+  },
+  {
+   "line": 25,
+   "file": "day12-line025.mp3",
+   "sentence_id": "pt-a2-day12-s25",
+   "speaker": "S",
+   "pt": "Isso é bom para o meu filho.",
+   "ar": "هذا جيد لابني.",
+   "bytes": 16941
+  },
+  {
+   "line": 26,
+   "file": "day12-line026.mp3",
+   "sentence_id": "pt-a2-day12-s26",
+   "speaker": "A",
+   "pt": "Também tem um parque maior perto da praia.",
+   "ar": "توجد أيضاً حديقة أكبر قرب الشاطئ.",
+   "bytes": 25581
+  },
+  {
+   "line": 27,
+   "file": "day12-line027.mp3",
+   "sentence_id": "pt-a2-day12-s27",
+   "speaker": "S",
+   "pt": "Maior do que o parque do centro?",
+   "ar": "أكبر من حديقة الوسط؟",
+   "bytes": 17709
+  },
+  {
+   "line": 28,
+   "file": "day12-line028.mp3",
+   "sentence_id": "pt-a2-day12-s28",
+   "speaker": "A",
+   "pt": "Muito maior, e é mais seguro à noite.",
+   "ar": "أكبر بكثير، وهي أكثر أماناً في الليل.",
+   "bytes": 23085
+  },
+  {
+   "line": 29,
+   "file": "day12-line029.mp3",
+   "sentence_id": "pt-a2-day12-s29",
+   "speaker": "S",
+   "pt": "Hmm, agora está difícil escolher.",
+   "ar": "همم، الآن صار الاختيار صعباً.",
+   "bytes": 21741
+  },
+  {
+   "line": 30,
+   "file": "day12-line030.mp3",
+   "sentence_id": "pt-a2-day12-s30",
+   "speaker": "A",
+   "pt": "Eu escolheria a praia, mas você trabalha no centro.",
+   "ar": "كنت سأختار الشاطئ، لكنك تعمل في الوسط.",
+   "bytes": 30765
+  },
+  {
+   "line": 31,
+   "file": "day12-line031.mp3",
+   "sentence_id": "pt-a2-day12-s31",
+   "speaker": "S",
+   "pt": "É. Duas horas por dia no ônibus é pior do que um pouco de barulho.",
+   "ar": "صحيح. ساعتان يومياً في الحافلة أسوأ من قليل من الضجيج.",
+   "bytes": 39021
+  },
+  {
+   "line": 32,
+   "file": "day12-line032.mp3",
+   "sentence_id": "pt-a2-day12-s32",
+   "speaker": "A",
+   "pt": "Então o do centro parece mais sensato.",
+   "ar": "إذن شقة الوسط تبدو أكثر منطقية.",
+   "bytes": 21741
+  },
+  {
+   "line": 33,
+   "file": "day12-line033.mp3",
+   "sentence_id": "pt-a2-day12-s33",
+   "speaker": "S",
+   "pt": "Você pode negociar o aluguel com o dono?",
+   "ar": "هل يمكنك التفاوض على الإيجار مع المالك؟",
+   "bytes": 22125
+  },
+  {
+   "line": 34,
+   "file": "day12-line034.mp3",
+   "sentence_id": "pt-a2-day12-s34",
+   "speaker": "A",
+   "pt": "Posso tentar. O aluguel do centro é mais alto.",
+   "ar": "يمكنني المحاولة. إيجار الوسط أعلى.",
+   "bytes": 27501
+  },
+  {
+   "line": 35,
+   "file": "day12-line035.mp3",
+   "sentence_id": "pt-a2-day12-s35",
+   "speaker": "S",
+   "pt": "Quanto mais alto?",
+   "ar": "أعلى بكم؟",
+   "bytes": 12141
+  },
+  {
+   "line": 36,
+   "file": "day12-line036.mp3",
+   "sentence_id": "pt-a2-day12-s36",
+   "speaker": "A",
+   "pt": "Uns trezentos reais a mais por mês.",
+   "ar": "حوالي ثلاثمئة ريال أكثر في الشهر.",
+   "bytes": 19629
+  },
+  {
+   "line": 37,
+   "file": "day12-line037.mp3",
+   "sentence_id": "pt-a2-day12-s37",
+   "speaker": "S",
+   "pt": "Talvez ele abaixe um pouco.",
+   "ar": "ربما يخفّض قليلاً.",
+   "bytes": 19629
+  },
+  {
+   "line": 38,
+   "file": "day12-line038.mp3",
+   "sentence_id": "pt-a2-day12-s38",
+   "speaker": "A",
+   "pt": "Vou ligar hoje e falar com ele.",
+   "ar": "سأتصل اليوم وأتكلم معه.",
+   "bytes": 15981
+  },
+  {
+   "line": 39,
+   "file": "day12-line039.mp3",
+   "sentence_id": "pt-a2-day12-s39",
+   "speaker": "S",
+   "pt": "Ótimo. Me conta o que ele disser.",
+   "ar": "ممتاز. أخبرني بما يقول.",
+   "bytes": 19245
+  },
+  {
+   "line": 40,
+   "file": "day12-line040.mp3",
+   "sentence_id": "pt-a2-day12-s40",
+   "speaker": "A",
+   "pt": "Combinado. Te mando uma mensagem amanhã.",
+   "ar": "اتفقنا. سأرسل لك رسالة غداً.",
+   "bytes": 21549
+  }
+ ]
+}
