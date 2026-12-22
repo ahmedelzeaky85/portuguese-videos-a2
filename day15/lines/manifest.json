@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "pt-a2-day15-s01",
+   "pt": "A minha cidade é grande e muito movimentada.",
+   "ar": "مدينتي كبيرة ومزدحمة جداً.",
+   "bytes": 118509
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "pt-a2-day15-s02",
+   "pt": "Tem muitos restaurantes e lojas boas.",
+   "ar": "فيها مطاعم كثيرة ومحلات جيدة.",
+   "bytes": 111789
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "pt-a2-day15-s03",
+   "pt": "O problema é o trânsito de manhã.",
+   "ar": "المشكلة هي الزحام في الصباح.",
+   "bytes": 102189
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "pt-a2-day15-s04",
+   "pt": "Não tem estacionamento perto do centro.",
+   "ar": "لا يوجد موقف سيارات قريب من الوسط.",
+   "bytes": 101229
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "pt-a2-day15-s05",
+   "pt": "O metrô é rápido, mas está sempre cheio.",
+   "ar": "المترو سريع، لكنه مزدحم دائماً.",
+   "bytes": 112173
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "pt-a2-day15-s06",
+   "pt": "No bairro onde eu moro é mais calmo.",
+   "ar": "الحي الذي أسكن فيه أهدأ.",
+   "bytes": 91821
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "pt-a2-day15-s07",
+   "pt": "Tem um mercado novo na esquina.",
+   "ar": "يوجد سوق جديد عند الناصية.",
+   "bytes": 81261
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "pt-a2-day15-s08",
+   "pt": "Falta um parque para as crianças.",
+   "ar": "تنقصنا حديقة للأطفال.",
+   "bytes": 86445
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "pt-a2-day15-s09",
+   "pt": "À noite, as ruas ficam mais tranquilas.",
+   "ar": "في الليل تصبح الشوارع أهدأ.",
+   "bytes": 122157
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "pt-a2-day15-s10",
+   "pt": "Eu gosto daqui, apesar dos problemas.",
+   "ar": "أنا أحبّ المكان هنا، رغم المشاكل.",
+   "bytes": 104493
+  }
+ ]
+}
