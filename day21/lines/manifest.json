@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "pt-a2-day21-s01",
+   "pt": "Eu não estou me sentindo bem hoje.",
+   "ar": "لا أشعر بأنني بخير اليوم.",
+   "bytes": 88173
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "pt-a2-day21-s02",
+   "pt": "Estou com dor de cabeça desde ontem.",
+   "ar": "عندي صداع منذ أمس.",
+   "bytes": 106413
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "pt-a2-day21-s03",
+   "pt": "Estou com um pouco de febre, trinta e oito.",
+   "ar": "عندي حرارة قليلة، ثمانية وثلاثون.",
+   "bytes": 121197
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "pt-a2-day21-s04",
+   "pt": "Preciso marcar uma consulta com o médico.",
+   "ar": "أحتاج إلى حجز موعد مع الطبيب.",
+   "bytes": 100845
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "pt-a2-day21-s05",
+   "pt": "Tem horário amanhã de manhã?",
+   "ar": "هل يوجد موعد غداً صباحاً؟",
+   "bytes": 78765
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "pt-a2-day21-s06",
+   "pt": "Eu tomo esse remédio duas vezes por dia.",
+   "ar": "آخذ هذا الدواء مرتين في اليوم.",
+   "bytes": 114285
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "pt-a2-day21-s07",
+   "pt": "Estou com dor de garganta e tosse.",
+   "ar": "عندي ألم في الحلق وكحّة.",
+   "bytes": 113709
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "pt-a2-day21-s08",
+   "pt": "O médico pediu um exame de sangue.",
+   "ar": "طلب الطبيب تحليل دم.",
+   "bytes": 93933
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "pt-a2-day21-s09",
+   "pt": "Vou à farmácia comprar o remédio.",
+   "ar": "سأذهب إلى الصيدلية لشراء الدواء.",
+   "bytes": 89517
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "pt-a2-day21-s10",
+   "pt": "Obrigado, doutor. Vou descansar em casa.",
+   "ar": "شكراً يا دكتور. سأستريح في البيت.",
+   "bytes": 111021
+  }
+ ]
+}
