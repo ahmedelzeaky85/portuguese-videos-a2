@@ -1,0 +1,368 @@
+{
+ "level": "a2",
+ "day": 24,
+ "count": 40,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "pt-a2-day24-s01",
+   "speaker": "S",
+   "pt": "Oi! Como foi o fim de semana fora?",
+   "ar": "أهلاً! كيف كانت رحلة نهاية الأسبوع؟",
+   "bytes": 25197
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "pt-a2-day24-s02",
+   "speaker": "A",
+   "pt": "Foi ótimo, mas muito curto.",
+   "ar": "كانت رائعة، لكنها قصيرة جداً.",
+   "bytes": 21165
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "pt-a2-day24-s03",
+   "speaker": "S",
+   "pt": "Onde vocês foram?",
+   "ar": "إلى أين ذهبتم؟",
+   "bytes": 10605
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "pt-a2-day24-s04",
+   "speaker": "A",
+   "pt": "A gente foi para uma cidade pequena perto da serra.",
+   "ar": "ذهبنا إلى مدينة صغيرة قرب الجبال.",
+   "bytes": 26925
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "pt-a2-day24-s05",
+   "speaker": "S",
+   "pt": "Que legal! Como vocês chegaram lá?",
+   "ar": "جميل! كيف وصلتم إلى هناك؟",
+   "bytes": 24045
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "pt-a2-day24-s06",
+   "speaker": "A",
+   "pt": "De carro. Duas horas e meia de viagem.",
+   "ar": "بالسيارة. رحلة ساعتين ونصف.",
+   "bytes": 23661
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "pt-a2-day24-s07",
+   "speaker": "S",
+   "pt": "O caminho é bonito?",
+   "ar": "هل الطريق جميل؟",
+   "bytes": 10413
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "pt-a2-day24-s08",
+   "speaker": "A",
+   "pt": "Muito. A estrada passa entre montanhas verdes.",
+   "ar": "جداً. الطريق يمر بين جبال خضراء.",
+   "bytes": 33645
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "pt-a2-day24-s09",
+   "speaker": "S",
+   "pt": "E onde vocês ficaram?",
+   "ar": "وأين أقمتما؟",
+   "bytes": 11949
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "pt-a2-day24-s10",
+   "speaker": "A",
+   "pt": "Numa pousada simples, com café da manhã incluído.",
+   "ar": "في نُزل بسيط، مع الفطور.",
+   "bytes": 28077
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "pt-a2-day24-s11",
+   "speaker": "S",
+   "pt": "O quarto era bom?",
+   "ar": "هل كانت الغرفة جيدة؟",
+   "bytes": 8301
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "pt-a2-day24-s12",
+   "speaker": "A",
+   "pt": "Era pequeno, mas muito limpo e com uma varanda.",
+   "ar": "كانت صغيرة، لكنها نظيفة جداً وفيها شرفة.",
+   "bytes": 29997
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "pt-a2-day24-s13",
+   "speaker": "S",
+   "pt": "Que vista tinha a varanda?",
+   "ar": "ما الإطلالة التي كانت من الشرفة؟",
+   "bytes": 15981
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "pt-a2-day24-s14",
+   "speaker": "A",
+   "pt": "Para o vale. De manhã, a neblina cobria tudo.",
+   "ar": "على الوادي. في الصباح كان الضباب يغطي كل شيء.",
+   "bytes": 31149
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "pt-a2-day24-s15",
+   "speaker": "S",
+   "pt": "Deve ter sido lindo.",
+   "ar": "لا بد أنه كان جميلاً.",
+   "bytes": 12333
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "pt-a2-day24-s16",
+   "speaker": "A",
+   "pt": "Foi. Tirei muitas fotos antes do café.",
+   "ar": "كان كذلك. التقطت صوراً كثيرة قبل الفطور.",
+   "bytes": 26349
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "pt-a2-day24-s17",
+   "speaker": "S",
+   "pt": "E o que vocês fizeram no sábado?",
+   "ar": "وماذا فعلتم يوم السبت؟",
+   "bytes": 15405
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "pt-a2-day24-s18",
+   "speaker": "A",
+   "pt": "Caminhamos até uma cachoeira e depois almoçamos na praça.",
+   "ar": "مشينا إلى شلال ثم تغدّينا في الساحة.",
+   "bytes": 34413
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "pt-a2-day24-s19",
+   "speaker": "S",
+   "pt": "A comida era boa?",
+   "ar": "هل كان الأكل جيداً؟",
+   "bytes": 10413
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "pt-a2-day24-s20",
+   "speaker": "A",
+   "pt": "Muito. Provei um prato típico com feijão e carne.",
+   "ar": "جداً. جرّبت طبقاً تقليدياً بالفاصولياء واللحم.",
+   "bytes": 36525
+  },
+  {
+   "line": 21,
+   "file": "day24-line021.mp3",
+   "sentence_id": "pt-a2-day24-s21",
+   "speaker": "S",
+   "pt": "Você comprou alguma coisa?",
+   "ar": "هل اشتريت شيئاً؟",
+   "bytes": 14445
+  },
+  {
+   "line": 22,
+   "file": "day24-line022.mp3",
+   "sentence_id": "pt-a2-day24-s22",
+   "speaker": "A",
+   "pt": "Comprei um pote de doce de leite para a minha mãe.",
+   "ar": "اشتريت علبة حلاوة حليب لأمي.",
+   "bytes": 25581
+  },
+  {
+   "line": 23,
+   "file": "day24-line023.mp3",
+   "sentence_id": "pt-a2-day24-s23",
+   "speaker": "S",
+   "pt": "E no domingo, o que fizeram?",
+   "ar": "ويوم الأحد، ماذا فعلتم؟",
+   "bytes": 16557
+  },
+  {
+   "line": 24,
+   "file": "day24-line024.mp3",
+   "sentence_id": "pt-a2-day24-s24",
+   "speaker": "A",
+   "pt": "Visitamos uma feira de artesanato e voltamos cedo.",
+   "ar": "زرنا سوقاً للحرف اليدوية وعدنا مبكراً.",
+   "bytes": 28845
+  },
+  {
+   "line": 25,
+   "file": "day24-line025.mp3",
+   "sentence_id": "pt-a2-day24-s25",
+   "speaker": "S",
+   "pt": "Voltaram cedo por quê?",
+   "ar": "لماذا عدتم مبكراً؟",
+   "bytes": 14445
+  },
+  {
+   "line": 26,
+   "file": "day24-line026.mp3",
+   "sentence_id": "pt-a2-day24-s26",
+   "speaker": "A",
+   "pt": "Porque tinha trânsito na estrada no fim da tarde.",
+   "ar": "لأن الطريق كان مزدحماً في آخر النهار.",
+   "bytes": 23469
+  },
+  {
+   "line": 27,
+   "file": "day24-line027.mp3",
+   "sentence_id": "pt-a2-day24-s27",
+   "speaker": "S",
+   "pt": "Faz sentido. E o tempo, estava bom?",
+   "ar": "منطقي. والطقس، هل كان جيداً؟",
+   "bytes": 19053
+  },
+  {
+   "line": 28,
+   "file": "day24-line028.mp3",
+   "sentence_id": "pt-a2-day24-s28",
+   "speaker": "A",
+   "pt": "No sábado fez sol, mas no domingo choveu um pouco.",
+   "ar": "السبت كانت الشمس ساطعة، لكن الأحد أمطرت قليلاً.",
+   "bytes": 40173
+  },
+  {
+   "line": 29,
+   "file": "day24-line029.mp3",
+   "sentence_id": "pt-a2-day24-s29",
+   "speaker": "S",
+   "pt": "Vocês levariam as crianças na próxima vez?",
+   "ar": "هل ستأخذون الأطفال في المرة القادمة؟",
+   "bytes": 20205
+  },
+  {
+   "line": 30,
+   "file": "day24-line030.mp3",
+   "sentence_id": "pt-a2-day24-s30",
+   "speaker": "A",
+   "pt": "Sim, a cidade é tranquila e tem um parque grande.",
+   "ar": "نعم، المدينة هادئة وفيها حديقة كبيرة.",
+   "bytes": 33453
+  },
+  {
+   "line": 31,
+   "file": "day24-line031.mp3",
+   "sentence_id": "pt-a2-day24-s31",
+   "speaker": "S",
+   "pt": "Quanto custou a viagem, mais ou menos?",
+   "ar": "كم كلّفت الرحلة تقريباً؟",
+   "bytes": 17901
+  },
+  {
+   "line": 32,
+   "file": "day24-line032.mp3",
+   "sentence_id": "pt-a2-day24-s32",
+   "speaker": "A",
+   "pt": "Uns oitocentos reais para os dois, com tudo.",
+   "ar": "حوالي ثمانمئة ريال للاثنين، مع كل شيء.",
+   "bytes": 24045
+  },
+  {
+   "line": 33,
+   "file": "day24-line033.mp3",
+   "sentence_id": "pt-a2-day24-s33",
+   "speaker": "S",
+   "pt": "Foi barato. Eu queria ir também.",
+   "ar": "كان ذلك رخيصاً. أريد أن أذهب أنا أيضاً.",
+   "bytes": 19053
+  },
+  {
+   "line": 34,
+   "file": "day24-line034.mp3",
+   "sentence_id": "pt-a2-day24-s34",
+   "speaker": "A",
+   "pt": "Você deveria ir no mês que vem, antes das férias.",
+   "ar": "عليك أن تذهب الشهر القادم، قبل العطلة.",
+   "bytes": 27309
+  },
+  {
+   "line": 35,
+   "file": "day24-line035.mp3",
+   "sentence_id": "pt-a2-day24-s35",
+   "speaker": "S",
+   "pt": "Vou ver se consigo folga no trabalho.",
+   "ar": "سأرى إن كان بإمكاني أخذ إجازة من العمل.",
+   "bytes": 18669
+  },
+  {
+   "line": 36,
+   "file": "day24-line036.mp3",
+   "sentence_id": "pt-a2-day24-s36",
+   "speaker": "A",
+   "pt": "Se você for, me chama. Eu volto com você.",
+   "ar": "إن ذهبت، أخبرني. سأعود معك.",
+   "bytes": 24237
+  },
+  {
+   "line": 37,
+   "file": "day24-line037.mp3",
+   "sentence_id": "pt-a2-day24-s37",
+   "speaker": "S",
+   "pt": "Sério? Ia ser ótimo.",
+   "ar": "حقاً؟ سيكون ذلك رائعاً.",
+   "bytes": 19629
+  },
+  {
+   "line": 38,
+   "file": "day24-line038.mp3",
+   "sentence_id": "pt-a2-day24-s38",
+   "speaker": "A",
+   "pt": "Eu conheço uma pousada ainda mais barata.",
+   "ar": "أعرف نُزلاً أرخص من ذلك.",
+   "bytes": 20013
+  },
+  {
+   "line": 39,
+   "file": "day24-line039.mp3",
+   "sentence_id": "pt-a2-day24-s39",
+   "speaker": "S",
+   "pt": "Então me manda o nome dela.",
+   "ar": "إذن أرسل لي اسمه.",
+   "bytes": 15981
+  },
+  {
+   "line": 40,
+   "file": "day24-line040.mp3",
+   "sentence_id": "pt-a2-day24-s40",
+   "speaker": "A",
+   "pt": "Mando hoje à noite, com as fotos.",
+   "ar": "سأرسله الليلة، مع الصور.",
+   "bytes": 15021
+  }
+ ]
+}
