@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "pt-a2-day25-s01",
+   "pt": "Você sabe fazer esse bolo?",
+   "ar": "هل تعرف كيف تصنع هذه الكعكة؟",
+   "bytes": 75693
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "pt-a2-day25-s02",
+   "pt": "Bata os ovos com o açúcar até ficar claro.",
+   "ar": "اخفق البيض مع السكر حتى يصبح فاتحاً.",
+   "bytes": 129837
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "pt-a2-day25-s03",
+   "pt": "Depois junte a farinha e o leite.",
+   "ar": "ثم أضف الطحين والحليب.",
+   "bytes": 111213
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "pt-a2-day25-s04",
+   "pt": "Eu corto a cebola bem fininha.",
+   "ar": "أقطع البصل رقيقاً جداً.",
+   "bytes": 96237
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "pt-a2-day25-s05",
+   "pt": "Deixe no forno por trinta minutos.",
+   "ar": "اتركها في الفرن ثلاثين دقيقة.",
+   "bytes": 92781
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "pt-a2-day25-s06",
+   "pt": "Prove o molho e veja se falta sal.",
+   "ar": "تذوّق الصلصة وانظر إن كانت تحتاج ملحاً.",
+   "bytes": 92397
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "pt-a2-day25-s07",
+   "pt": "A receita pede duas colheres de azeite.",
+   "ar": "الوصفة تحتاج ملعقتين من زيت الزيتون.",
+   "bytes": 113325
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "pt-a2-day25-s08",
+   "pt": "Eu prefiro cozinhar em casa no domingo.",
+   "ar": "أفضّل الطبخ في البيت يوم الأحد.",
+   "bytes": 103149
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "pt-a2-day25-s09",
+   "pt": "Você pode me passar a receita da sua mãe?",
+   "ar": "هل يمكنك أن تعطيني وصفة أمك؟",
+   "bytes": 113133
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "pt-a2-day25-s10",
+   "pt": "Fica pronto em vinte minutos, é rápido.",
+   "ar": "يكون جاهزاً في عشرين دقيقة، إنه سريع.",
+   "bytes": 109101
+  }
+ ]
+}
