@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "pt-a2-day04-s01",
+   "pt": "No fim de semana passado eu fui ao centro da cidade.",
+   "ar": "في نهاية الأسبوع الماضي ذهبت إلى وسط المدينة.",
+   "bytes": 130029
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "pt-a2-day04-s02",
+   "pt": "Primeiro, eu tomei café da manhã numa padaria.",
+   "ar": "أولاً، تناولت الفطور في مخبز.",
+   "bytes": 107949
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "pt-a2-day04-s03",
+   "pt": "Depois, encontrei um amigo na praça.",
+   "ar": "بعد ذلك، قابلت صديقاً في الساحة.",
+   "bytes": 94125
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "pt-a2-day04-s04",
+   "pt": "Enquanto nós falávamos, começou a chover.",
+   "ar": "بينما كنّا نتكلّم، بدأ المطر.",
+   "bytes": 103149
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "pt-a2-day04-s05",
+   "pt": "Então, nós entramos num museu para nos abrigar.",
+   "ar": "فدخلنا متحفاً لنحتمي من المطر.",
+   "bytes": 105261
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "pt-a2-day04-s06",
+   "pt": "Nós vimos uma exposição muito interessante.",
+   "ar": "شاهدنا معرضاً مثيراً للاهتمام.",
+   "bytes": 107181
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "pt-a2-day04-s07",
+   "pt": "No fim, o sol voltou e nós fomos a pé para casa.",
+   "ar": "في النهاية، عادت الشمس وذهبنا مشياً إلى البيت.",
+   "bytes": 122349
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "pt-a2-day04-s08",
+   "pt": "Eu cheguei em casa cansado, mas feliz.",
+   "ar": "وصلت إلى البيت متعباً لكن سعيداً.",
+   "bytes": 110445
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "pt-a2-day04-s09",
+   "pt": "À noite, eu contei tudo para a minha irmã.",
+   "ar": "في الليل، حكيت كل شيء لأختي.",
+   "bytes": 94125
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "pt-a2-day04-s10",
+   "pt": "Foi um dia simples, mas eu nunca vou esquecer.",
+   "ar": "كان يوماً بسيطاً، لكنني لن أنساه أبداً.",
+   "bytes": 117549
+  }
+ ]
+}
