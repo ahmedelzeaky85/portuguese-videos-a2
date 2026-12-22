@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "pt-a2-day19-s01",
+   "pt": "A reunião começa às nove e meia.",
+   "ar": "الاجتماع يبدأ في التاسعة والنصف.",
+   "bytes": 97773
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "pt-a2-day19-s02",
+   "pt": "Você pode me enviar a apresentação antes?",
+   "ar": "هل يمكنك أن ترسل لي العرض التقديمي قبل ذلك؟",
+   "bytes": 101037
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "pt-a2-day19-s03",
+   "pt": "Eu vou responder o e-mail hoje à tarde.",
+   "ar": "سأجيب على البريد الإلكتروني بعد الظهر اليوم.",
+   "bytes": 102573
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "pt-a2-day19-s04",
+   "pt": "Precisamos marcar uma reunião com a equipe.",
+   "ar": "نحتاج إلى تحديد اجتماع مع الفريق.",
+   "bytes": 103533
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "pt-a2-day19-s05",
+   "pt": "O prazo do projeto é na sexta-feira.",
+   "ar": "موعد تسليم المشروع يوم الجمعة.",
+   "bytes": 106797
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "pt-a2-day19-s06",
+   "pt": "Eu não vou chegar a tempo, o trânsito está ruim.",
+   "ar": "لن أصل في الوقت المحدد، الزحام سيئ.",
+   "bytes": 121197
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "pt-a2-day19-s07",
+   "pt": "Você pode assumir a parte do relatório?",
+   "ar": "هل يمكنك أن تتولّى جزء التقرير؟",
+   "bytes": 104877
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "pt-a2-day19-s08",
+   "pt": "Vou mandar a mensagem no grupo agora.",
+   "ar": "سأرسل الرسالة في المجموعة الآن.",
+   "bytes": 90477
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "pt-a2-day19-s09",
+   "pt": "A chefe pediu para revisar os números.",
+   "ar": "المديرة طلبت مراجعة الأرقام.",
+   "bytes": 100653
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "pt-a2-day19-s10",
+   "pt": "Está tudo pronto para amanhã?",
+   "ar": "هل كل شيء جاهز للغد؟",
+   "bytes": 69549
+  }
+ ]
+}
