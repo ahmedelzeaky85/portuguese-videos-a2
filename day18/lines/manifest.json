@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 18,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "pt-a2-day18-s01",
+   "pt": "Eu preciso ir ao banco trocar dinheiro.",
+   "ar": "أحتاج إلى الذهاب إلى البنك لتبديل النقود.",
+   "bytes": 104109
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "pt-a2-day18-s02",
+   "pt": "O caixa eletrônico fica aberto vinte e quatro horas.",
+   "ar": "الصراف الآلي مفتوح أربعاً وعشرين ساعة.",
+   "bytes": 133101
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "pt-a2-day18-s03",
+   "pt": "Meu cartão não passou na máquina.",
+   "ar": "بطاقتي لم تمرّ في الجهاز.",
+   "bytes": 91245
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "pt-a2-day18-s04",
+   "pt": "Você aceita cartão ou só dinheiro?",
+   "ar": "هل تقبلون البطاقة أم النقود فقط؟",
+   "bytes": 95469
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "pt-a2-day18-s05",
+   "pt": "Eu prefiro pagar por aplicativo.",
+   "ar": "أفضّل الدفع عبر التطبيق.",
+   "bytes": 92397
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "pt-a2-day18-s06",
+   "pt": "Qual é a taxa para transferir para outra conta?",
+   "ar": "ما هي العمولة للتحويل إلى حساب آخر؟",
+   "bytes": 120429
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "pt-a2-day18-s07",
+   "pt": "O pagamento foi aprovado na hora.",
+   "ar": "تمت الموافقة على الدفع فوراً.",
+   "bytes": 95469
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "pt-a2-day18-s08",
+   "pt": "Eu esqueci a senha do aplicativo do banco.",
+   "ar": "نسيت كلمة المرور لتطبيق البنك.",
+   "bytes": 113517
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "pt-a2-day18-s09",
+   "pt": "A fatura do cartão vence no dia dez.",
+   "ar": "فاتورة البطاقة تستحق في اليوم العاشر.",
+   "bytes": 102381
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "pt-a2-day18-s10",
+   "pt": "Ele me deve duzentos reais desde o mês passado.",
+   "ar": "هو مدين لي بمئتي ريال منذ الشهر الماضي.",
+   "bytes": 138669
+  }
+ ]
+}
