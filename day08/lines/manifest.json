@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "pt-a2-day08-s01",
+   "pt": "Você pode me ajudar um momento?",
+   "ar": "هل يمكنك مساعدتي لحظة؟",
+   "bytes": 76461
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "pt-a2-day08-s02",
+   "pt": "Claro, o que você precisa?",
+   "ar": "طبعاً، ماذا تحتاج؟",
+   "bytes": 73389
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "pt-a2-day08-s03",
+   "pt": "Você poderia abrir a janela, por favor?",
+   "ar": "هل يمكنك أن تفتح النافذة، من فضلك؟",
+   "bytes": 86445
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "pt-a2-day08-s04",
+   "pt": "Eu poderia usar o seu telefone?",
+   "ar": "هل يمكنني استخدام تليفونك؟",
+   "bytes": 83949
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "pt-a2-day08-s05",
+   "pt": "Será que você pode me emprestar um lápis?",
+   "ar": "هل يمكنك أن تعيرني قلماً؟",
+   "bytes": 88365
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "pt-a2-day08-s06",
+   "pt": "Com certeza. Aqui está.",
+   "ar": "بالتأكيد. تفضّل.",
+   "bytes": 70125
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "pt-a2-day08-s07",
+   "pt": "Você se importa se eu me sentar aqui?",
+   "ar": "هل تمانع إن جلست هنا؟",
+   "bytes": 78381
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "pt-a2-day08-s08",
+   "pt": "Não, claro que não. Fique à vontade.",
+   "ar": "لا، طبعاً لا. خذ راحتك.",
+   "bytes": 95085
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "pt-a2-day08-s09",
+   "pt": "Muito obrigado pela ajuda.",
+   "ar": "شكراً جزيلاً على المساعدة.",
+   "bytes": 75885
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "pt-a2-day08-s10",
+   "pt": "De nada. Qualquer coisa, me chama.",
+   "ar": "على الرحب والسعة. إن احتجت شيئاً، نادني.",
+   "bytes": 90861
+  }
+ ]
+}
