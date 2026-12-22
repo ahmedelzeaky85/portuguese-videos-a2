@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "pt-a2-day23-s01",
+   "pt": "O meu voo sai às sete da manhã.",
+   "ar": "رحلتي تنطلق في السابعة صباحاً.",
+   "bytes": 95661
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "pt-a2-day23-s02",
+   "pt": "Preciso fazer o check-in duas horas antes.",
+   "ar": "أحتاج إلى تسجيل الوصول قبل ساعتين.",
+   "bytes": 107181
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "pt-a2-day23-s03",
+   "pt": "Onde fica o portão de embarque?",
+   "ar": "أين بوابة الصعود إلى الطائرة؟",
+   "bytes": 84141
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "pt-a2-day23-s04",
+   "pt": "A minha mala é grande, vou despachar.",
+   "ar": "حقيبتي كبيرة، سأسجّلها.",
+   "bytes": 98349
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "pt-a2-day23-s05",
+   "pt": "O voo está atrasado uma hora.",
+   "ar": "الرحلة متأخرة ساعة.",
+   "bytes": 99309
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "pt-a2-day23-s06",
+   "pt": "Você tem um assento na janela?",
+   "ar": "هل لديك مقعد عند النافذة؟",
+   "bytes": 87789
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "pt-a2-day23-s07",
+   "pt": "Eu vou ficar em São Paulo três dias.",
+   "ar": "سأبقى في ساو باولو ثلاثة أيام.",
+   "bytes": 96237
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "pt-a2-day23-s08",
+   "pt": "Preciso de um táxi para o hotel.",
+   "ar": "أحتاج إلى سيارة أجرة إلى الفندق.",
+   "bytes": 102189
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "pt-a2-day23-s09",
+   "pt": "A passagem de volta é no domingo.",
+   "ar": "تذكرة العودة يوم الأحد.",
+   "bytes": 89901
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "pt-a2-day23-s10",
+   "pt": "A minha conexão é em Lisboa.",
+   "ar": "رحلتي التالية عبر لشبونة.",
+   "bytes": 89517
+  }
+ ]
+}
