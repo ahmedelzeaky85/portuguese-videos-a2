@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "pt-a2-day07-s01",
+   "pt": "Podemos nos encontrar amanhã à tarde?",
+   "ar": "هل يمكن أن نتقابل غداً بعد الظهر؟",
+   "bytes": 87021
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "pt-a2-day07-s02",
+   "pt": "Para mim está bem. A que horas?",
+   "ar": "بالنسبة لي هذا مناسب. في أي ساعة؟",
+   "bytes": 78765
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "pt-a2-day07-s03",
+   "pt": "Que tal às cinco, no café da praça?",
+   "ar": "ما رأيك في الخامسة في مقهى الساحة؟",
+   "bytes": 89709
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "pt-a2-day07-s04",
+   "pt": "Desculpa, às cinco eu trabalho. Podemos mudar?",
+   "ar": "آسف، في الخامسة أعمل. هل يمكن أن نغيّر؟",
+   "bytes": 116205
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "pt-a2-day07-s05",
+   "pt": "Claro. Pode ser às sete?",
+   "ar": "طبعاً. هل يمكن في السابعة؟",
+   "bytes": 73005
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "pt-a2-day07-s06",
+   "pt": "Às sete é um pouco tarde para mim.",
+   "ar": "السابعة متأخرة قليلاً بالنسبة لي.",
+   "bytes": 92205
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "pt-a2-day07-s07",
+   "pt": "Então vamos marcar para sábado de manhã.",
+   "ar": "إذاً لنحدّد صباح السبت.",
+   "bytes": 92205
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "pt-a2-day07-s08",
+   "pt": "Combinado. Vou confirmar na sexta.",
+   "ar": "اتفقنا. سأؤكّد يوم الجمعة.",
+   "bytes": 85485
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "pt-a2-day07-s09",
+   "pt": "Se eu não puder, eu te aviso.",
+   "ar": "إن لم أستطع، سأخبرك.",
+   "bytes": 79149
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "pt-a2-day07-s10",
+   "pt": "Perfeito. Até sábado!",
+   "ar": "ممتاز. إلى السبت!",
+   "bytes": 73581
+  }
+ ]
+}
