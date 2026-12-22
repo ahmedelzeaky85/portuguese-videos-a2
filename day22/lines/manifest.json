@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "pt-a2-day22-s01",
+   "pt": "Preciso de ajuda, é uma emergência.",
+   "ar": "أحتاج إلى مساعدة، هذه حالة طارئة.",
+   "bytes": 101997
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "pt-a2-day22-s02",
+   "pt": "Chame uma ambulância, por favor!",
+   "ar": "اتصل بالإسعاف، من فضلك!",
+   "bytes": 83757
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "pt-a2-day22-s03",
+   "pt": "Meu filho caiu e machucou o braço.",
+   "ar": "ابني وقع وأصاب ذراعه.",
+   "bytes": 95853
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "pt-a2-day22-s04",
+   "pt": "Onde fica o hospital mais perto?",
+   "ar": "أين أقرب مستشفى؟",
+   "bytes": 99693
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "pt-a2-day22-s05",
+   "pt": "Alguém pode chamar a polícia?",
+   "ar": "هل يمكن لأحد أن يتصل بالشرطة؟",
+   "bytes": 75501
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "pt-a2-day22-s06",
+   "pt": "Eu perdi a minha carteira no metrô.",
+   "ar": "أضعت محفظتي في المترو.",
+   "bytes": 90477
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "pt-a2-day22-s07",
+   "pt": "O meu telefone foi roubado na rua.",
+   "ar": "سُرق هاتفي في الشارع.",
+   "bytes": 97197
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "pt-a2-day22-s08",
+   "pt": "Tem uma farmácia aberta agora?",
+   "ar": "هل توجد صيدلية مفتوحة الآن؟",
+   "bytes": 86061
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "pt-a2-day22-s09",
+   "pt": "Cuidado! Esse fio está solto.",
+   "ar": "انتبه! هذا السلك مفكوك.",
+   "bytes": 99117
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "pt-a2-day22-s10",
+   "pt": "Fique calmo, a ajuda já está chegando.",
+   "ar": "اهدأ، المساعدة في الطريق.",
+   "bytes": 115437
+  }
+ ]
+}
