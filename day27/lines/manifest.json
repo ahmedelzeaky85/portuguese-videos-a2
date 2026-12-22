@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "pt-a2-day27-s01",
+   "pt": "Eu uso o celular para tudo.",
+   "ar": "أستخدم الهاتف في كل شيء.",
+   "bytes": 81069
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "pt-a2-day27-s02",
+   "pt": "A internet aqui está muito lenta hoje.",
+   "ar": "الإنترنت هنا بطيء جداً اليوم.",
+   "bytes": 112365
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "pt-a2-day27-s03",
+   "pt": "Você pode me mandar o link por mensagem?",
+   "ar": "هل يمكنك أن ترسل لي الرابط في رسالة؟",
+   "bytes": 97197
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "pt-a2-day27-s04",
+   "pt": "Esqueci a senha do meu e-mail de novo.",
+   "ar": "نسيت كلمة مرور بريدي الإلكتروني مرة أخرى.",
+   "bytes": 114477
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "pt-a2-day27-s05",
+   "pt": "O aplicativo atualizou e mudou tudo.",
+   "ar": "التطبيق تحدّث وتغيّر كل شيء.",
+   "bytes": 106797
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "pt-a2-day27-s06",
+   "pt": "Preciso carregar o celular antes de sair.",
+   "ar": "أحتاج إلى شحن الهاتف قبل الخروج.",
+   "bytes": 112365
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "pt-a2-day27-s07",
+   "pt": "Eu pago as contas pelo aplicativo do banco.",
+   "ar": "أدفع الفواتير عبر تطبيق البنك.",
+   "bytes": 106989
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "pt-a2-day27-s08",
+   "pt": "Tem wifi no café? Qual é a senha?",
+   "ar": "هل يوجد واي فاي في المقهى؟ ما كلمة المرور؟",
+   "bytes": 108141
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "pt-a2-day27-s09",
+   "pt": "Meu computador está muito devagar.",
+   "ar": "حاسوبي بطيء جداً.",
+   "bytes": 106797
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "pt-a2-day27-s10",
+   "pt": "Salvei o arquivo na nuvem, pode abrir.",
+   "ar": "حفظت الملف في السحابة، يمكنك فتحه.",
+   "bytes": 97773
+  }
+ ]
+}
