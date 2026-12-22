@@ -1,0 +1,328 @@
+{
+ "level": "a2",
+ "day": 6,
+ "count": 40,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "pt-a2-day06-s01",
+   "pt": "O que você vai fazer nestas férias?",
+   "ar": "ماذا ستفعل في هذه العطلة؟",
+   "bytes": 18669
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "pt-a2-day06-s02",
+   "pt": "Eu vou viajar para o Brasil com o meu irmão.",
+   "ar": "سأسافر إلى البرازيل مع أخي.",
+   "bytes": 25005
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "pt-a2-day06-s03",
+   "pt": "Que legal! E onde vocês vão ficar?",
+   "ar": "رائع! وأين ستنامان؟",
+   "bytes": 20589
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "pt-a2-day06-s04",
+   "pt": "Nós vamos procurar um apartamento pequeno no centro.",
+   "ar": "سنبحث عن شقة صغيرة في وسط البلد.",
+   "bytes": 25581
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "pt-a2-day06-s05",
+   "pt": "Vocês já compraram as passagens?",
+   "ar": "هل اشتريتما التذاكر بعد؟",
+   "bytes": 18861
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "pt-a2-day06-s06",
+   "pt": "Ainda não. Vamos comprar na semana que vem.",
+   "ar": "ليس بعد. سنشتريها الأسبوع القادم.",
+   "bytes": 24621
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "pt-a2-day06-s07",
+   "pt": "Vai ser caro?",
+   "ar": "هل سيكون غالياً؟",
+   "bytes": 12141
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "pt-a2-day06-s08",
+   "pt": "Um pouco, mas vamos economizar no hotel.",
+   "ar": "قليلاً، لكننا سنوفّر في الفندق.",
+   "bytes": 25965
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "pt-a2-day06-s09",
+   "pt": "E o que vocês vão fazer lá?",
+   "ar": "وماذا ستفعلان هناك؟",
+   "bytes": 12525
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "pt-a2-day06-s10",
+   "pt": "Vamos visitar o Rio e depois a Bahia.",
+   "ar": "سنزور ريو ثم باهيا.",
+   "bytes": 23085
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "pt-a2-day06-s11",
+   "pt": "Você vai levar muita bagagem?",
+   "ar": "هل ستحمل أمتعة كثيرة؟",
+   "bytes": 16749
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "pt-a2-day06-s12",
+   "pt": "Só uma mala, porque vamos andar muito.",
+   "ar": "حقيبة واحدة فقط، لأننا سنمشي كثيراً.",
+   "bytes": 25965
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "pt-a2-day06-s13",
+   "pt": "Eu também quero viajar, mas vou ficar aqui.",
+   "ar": "أنا أيضاً أريد السفر، لكنني سأبقى هنا.",
+   "bytes": 23469
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "pt-a2-day06-s14",
+   "pt": "Por quê? Você não vai ter férias?",
+   "ar": "لماذا؟ ألن تحصل على عطلة؟",
+   "bytes": 19821
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "pt-a2-day06-s15",
+   "pt": "Vou ter, mas vou estudar para um exame.",
+   "ar": "سأحصل عليها، لكنني سأدرس لامتحان.",
+   "bytes": 22509
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "pt-a2-day06-s16",
+   "pt": "Que pena! Vai ser difícil?",
+   "ar": "يا للأسف! هل سيكون صعباً؟",
+   "bytes": 22125
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "pt-a2-day06-s17",
+   "pt": "Vai, mas no ano que vem eu vou viajar também.",
+   "ar": "سيكون، لكنني سأسافر أيضاً في العام القادم.",
+   "bytes": 24045
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "pt-a2-day06-s18",
+   "pt": "Então vamos combinar: eu vou te mandar fotos todos os dias.",
+   "ar": "إذاً سنتفق: سأرسل لك صوراً كل يوم.",
+   "bytes": 29805
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "pt-a2-day06-s19",
+   "pt": "Combinado! Você vai voltar quando?",
+   "ar": "اتفقنا! متى ستعود؟",
+   "bytes": 25005
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "pt-a2-day06-s20",
+   "pt": "Vou voltar no dia vinte de janeiro.",
+   "ar": "سأعود في العشرين من يناير.",
+   "bytes": 18669
+  },
+  {
+   "line": 21,
+   "file": "day06-line021.mp3",
+   "sentence_id": "pt-a2-day06-s21",
+   "pt": "Vou sentir a sua falta.",
+   "ar": "سأشتاق إليك.",
+   "bytes": 16941
+  },
+  {
+   "line": 22,
+   "file": "day06-line022.mp3",
+   "sentence_id": "pt-a2-day06-s22",
+   "pt": "Eu também. Prometo que vou ligar.",
+   "ar": "وأنا أيضاً. أعدك أنني سأتصل.",
+   "bytes": 20205
+  },
+  {
+   "line": 23,
+   "file": "day06-line023.mp3",
+   "sentence_id": "pt-a2-day06-s23",
+   "pt": "Você já sabe onde vai trabalhar depois?",
+   "ar": "هل تعرف أين ستعمل بعد ذلك؟",
+   "bytes": 21165
+  },
+  {
+   "line": 24,
+   "file": "day06-line024.mp3",
+   "sentence_id": "pt-a2-day06-s24",
+   "pt": "Vou começar num escritório novo em março.",
+   "ar": "سأبدأ في مكتب جديد في مارس.",
+   "bytes": 21165
+  },
+  {
+   "line": 25,
+   "file": "day06-line025.mp3",
+   "sentence_id": "pt-a2-day06-s25",
+   "pt": "Que bom! E você vai gostar?",
+   "ar": "جميل! هل ستحبه؟",
+   "bytes": 27885
+  },
+  {
+   "line": 26,
+   "file": "day06-line026.mp3",
+   "sentence_id": "pt-a2-day06-s26",
+   "pt": "Acho que sim. Vou aprender muita coisa.",
+   "ar": "أظن ذلك. سأتعلّم أشياء كثيرة.",
+   "bytes": 22509
+  },
+  {
+   "line": 27,
+   "file": "day06-line027.mp3",
+   "sentence_id": "pt-a2-day06-s27",
+   "pt": "Eu vou te ajudar com o inglês, se você quiser.",
+   "ar": "سأساعدك في الإنجليزية إن أردت.",
+   "bytes": 21549
+  },
+  {
+   "line": 28,
+   "file": "day06-line028.mp3",
+   "sentence_id": "pt-a2-day06-s28",
+   "pt": "Sério? Isso vai ser ótimo.",
+   "ar": "حقاً؟ سيكون هذا رائعاً.",
+   "bytes": 20589
+  },
+  {
+   "line": 29,
+   "file": "day06-line029.mp3",
+   "sentence_id": "pt-a2-day06-s29",
+   "pt": "Vamos marcar um dia para estudar juntos.",
+   "ar": "لنحدّد يوماً للدراسة معاً.",
+   "bytes": 20589
+  },
+  {
+   "line": 30,
+   "file": "day06-line030.mp3",
+   "sentence_id": "pt-a2-day06-s30",
+   "pt": "Pode ser no sábado?",
+   "ar": "هل يمكن السبت؟",
+   "bytes": 12909
+  },
+  {
+   "line": 31,
+   "file": "day06-line031.mp3",
+   "sentence_id": "pt-a2-day06-s31",
+   "pt": "No sábado eu vou almoçar com a minha mãe.",
+   "ar": "يوم السبت سأتغدى مع أمي.",
+   "bytes": 20589
+  },
+  {
+   "line": 32,
+   "file": "day06-line032.mp3",
+   "sentence_id": "pt-a2-day06-s32",
+   "pt": "Então domingo. Eu vou levar o meu computador.",
+   "ar": "إذاً الأحد. سأحضر حاسوبي.",
+   "bytes": 27885
+  },
+  {
+   "line": 33,
+   "file": "day06-line033.mp3",
+   "sentence_id": "pt-a2-day06-s33",
+   "pt": "Certo. Você vai trazer o material também?",
+   "ar": "حسناً. هل ستحضر المواد أيضاً؟",
+   "bytes": 24621
+  },
+  {
+   "line": 34,
+   "file": "day06-line034.mp3",
+   "sentence_id": "pt-a2-day06-s34",
+   "pt": "Vou trazer tudo.",
+   "ar": "سأحضر كل شيء.",
+   "bytes": 12525
+  },
+  {
+   "line": 35,
+   "file": "day06-line035.mp3",
+   "sentence_id": "pt-a2-day06-s35",
+   "pt": "Ótimo. Vamos nos falar antes.",
+   "ar": "ممتاز. سوف نتكلم قبل ذلك.",
+   "bytes": 18285
+  },
+  {
+   "line": 36,
+   "file": "day06-line036.mp3",
+   "sentence_id": "pt-a2-day06-s36",
+   "pt": "Vou te mandar uma mensagem na sexta.",
+   "ar": "سأرسل لك رسالة يوم الجمعة.",
+   "bytes": 17901
+  },
+  {
+   "line": 37,
+   "file": "day06-line037.mp3",
+   "sentence_id": "pt-a2-day06-s37",
+   "pt": "Combinado. Boa viagem!",
+   "ar": "اتفقنا. رحلة سعيدة!",
+   "bytes": 19245
+  },
+  {
+   "line": 38,
+   "file": "day06-line038.mp3",
+   "sentence_id": "pt-a2-day06-s38",
+   "pt": "Obrigado! Vou te contar tudo quando voltar.",
+   "ar": "شكراً! سأحكي لك كل شيء عندما أعود.",
+   "bytes": 25005
+  },
+  {
+   "line": 39,
+   "file": "day06-line039.mp3",
+   "sentence_id": "pt-a2-day06-s39",
+   "pt": "Vou esperar. Cuide-se!",
+   "ar": "سأنتظر. اعتنِ بنفسك!",
+   "bytes": 16749
+  },
+  {
+   "line": 40,
+   "file": "day06-line040.mp3",
+   "sentence_id": "pt-a2-day06-s40",
+   "pt": "Até logo!",
+   "ar": "إلى اللقاء!",
+   "bytes": 9069
+  }
+ ]
+}
