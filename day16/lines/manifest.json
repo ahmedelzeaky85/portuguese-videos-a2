@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "pt-a2-day16-s01",
+   "pt": "Eu estou procurando um apartamento para alugar.",
+   "ar": "أبحث عن شقة للإيجار.",
+   "bytes": 104301
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "pt-a2-day16-s02",
+   "pt": "O anúncio diz que tem dois quartos e uma varanda.",
+   "ar": "الإعلان يقول إن فيها غرفتَي نوم وشرفة.",
+   "bytes": 132717
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "pt-a2-day16-s03",
+   "pt": "O aluguel inclui a água e a luz?",
+   "ar": "هل يشمل الإيجار الماء والكهرباء؟",
+   "bytes": 106605
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "pt-a2-day16-s04",
+   "pt": "O contrato é de um ano, com renovação automática.",
+   "ar": "العقد لمدة سنة، مع تجديد تلقائي.",
+   "bytes": 118125
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "pt-a2-day16-s05",
+   "pt": "Preciso pagar um depósito de dois meses.",
+   "ar": "أحتاج إلى دفع تأمين شهرين.",
+   "bytes": 119277
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "pt-a2-day16-s06",
+   "pt": "A torneira da cozinha está vazando desde ontem.",
+   "ar": "صنبور المطبخ يسرّب منذ أمس.",
+   "bytes": 122349
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "pt-a2-day16-s07",
+   "pt": "O chuveiro não esquenta de manhã.",
+   "ar": "الدش لا يسخّن في الصباح.",
+   "bytes": 105261
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "pt-a2-day16-s08",
+   "pt": "Vou ligar para o dono e pedir para consertar.",
+   "ar": "سأتصل بالمالك وأطلب منه التصليح.",
+   "bytes": 99309
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "pt-a2-day16-s09",
+   "pt": "Ele disse que manda o técnico amanhã.",
+   "ar": "قال إنه سيرسل الفني غداً.",
+   "bytes": 103917
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "pt-a2-day16-s10",
+   "pt": "Se não resolver, eu vou falar com o síndico.",
+   "ar": "إن لم يُحلّ الأمر، سأتحدث مع مدير العمارة.",
+   "bytes": 116589
+  }
+ ]
+}
