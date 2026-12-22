@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "pt-a2-day11-s01",
+   "pt": "Eu me levanto às seis e meia todos os dias.",
+   "ar": "أنهض في السادسة والنصف كل يوم.",
+   "bytes": 142509
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "pt-a2-day11-s02",
+   "pt": "Primeiro eu tomo banho e depois me visto.",
+   "ar": "أولاً أستحم ثم أرتدي ملابسي.",
+   "bytes": 124269
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "pt-a2-day11-s03",
+   "pt": "Meu irmão se barbeia antes do café da manhã.",
+   "ar": "أخي يحلق قبل الفطور.",
+   "bytes": 146541
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "pt-a2-day11-s04",
+   "pt": "Ela se maquia no ônibus, todos os dias.",
+   "ar": "هي تضع مكياجها في الحافلة كل يوم.",
+   "bytes": 129261
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "pt-a2-day11-s05",
+   "pt": "A gente se encontra na padaria às sete.",
+   "ar": "نتقابل في المخبز في السابعة.",
+   "bytes": 115245
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "pt-a2-day11-s06",
+   "pt": "Você se lembra do nome dele?",
+   "ar": "هل تتذكر اسمه؟",
+   "bytes": 87789
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "pt-a2-day11-s07",
+   "pt": "Eu me lembro de você quando passo ali.",
+   "ar": "أتذكرك عندما أمر من هناك.",
+   "bytes": 104109
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "pt-a2-day11-s08",
+   "pt": "Você se sente bem hoje?",
+   "ar": "هل تشعر بخير اليوم؟",
+   "bytes": 79149
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "pt-a2-day11-s09",
+   "pt": "Nós nos deitamos tarde nos fins de semana.",
+   "ar": "ننام متأخرين في عطلة نهاية الأسبوع.",
+   "bytes": 124269
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "pt-a2-day11-s10",
+   "pt": "Antes de dormir, eu me preparo para o dia seguinte.",
+   "ar": "قبل النوم، أستعد لليوم التالي.",
+   "bytes": 143085
+  }
+ ]
+}
