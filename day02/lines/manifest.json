@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "pt-a2-day02-s01",
+   "pt": "Ultimamente tenho estudado português todos os dias.",
+   "ar": "مؤخراً أدرس البرتغالية كل يوم.",
+   "bytes": 131949
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "pt-a2-day02-s02",
+   "pt": "Esta semana tenho trabalhado muito.",
+   "ar": "هذا الأسبوع أعمل كثيراً.",
+   "bytes": 90285
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "pt-a2-day02-s03",
+   "pt": "Tenho falado com a minha família todos os dias.",
+   "ar": "أتكلّم مع أهلي كل يوم.",
+   "bytes": 100269
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "pt-a2-day02-s04",
+   "pt": "Nos últimos meses tenho lido muitos livros.",
+   "ar": "في الأشهر الأخيرة أقرأ كتباً كثيرة.",
+   "bytes": 102381
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "pt-a2-day02-s05",
+   "pt": "Ainda não tenho visto o filme novo.",
+   "ar": "لم أشاهد الفيلم الجديد بعد.",
+   "bytes": 88941
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "pt-a2-day02-s06",
+   "pt": "Já tenho feito exercício três vezes por semana.",
+   "ar": "أتمرّن بالفعل ثلاث مرات في الأسبوع.",
+   "bytes": 111789
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "pt-a2-day02-s07",
+   "pt": "Tenho aprendido palavras novas todos os dias.",
+   "ar": "أتعلّم كلمات جديدة كل يوم.",
+   "bytes": 114669
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "pt-a2-day02-s08",
+   "pt": "Ultimamente não tenho dormido bem.",
+   "ar": "مؤخراً لا أنام جيداً.",
+   "bytes": 90669
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "pt-a2-day02-s09",
+   "pt": "Tenho pensado muito no trabalho.",
+   "ar": "أفكّر كثيراً في العمل.",
+   "bytes": 81645
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "pt-a2-day02-s10",
+   "pt": "Este mês tenho economizado um pouco.",
+   "ar": "هذا الشهر أوفّر قليلاً.",
+   "bytes": 93165
+  }
+ ]
+}
