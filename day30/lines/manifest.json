@@ -1,0 +1,1502 @@
+{
+ "level": "a2",
+ "day": 30,
+ "count": 166,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "pt-a2-day30-s01",
+   "speaker": "S",
+   "pt": "Oi, Omar! Que bom te ver depois do curso.",
+   "ar": "أهلاً عمر! ما أجمل أن أراك بعد الدورة.",
+   "bytes": 23469
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "pt-a2-day30-s02",
+   "speaker": "A",
+   "pt": "Oi, Sara! Parece que foi rápido, mas foram seis semanas.",
+   "ar": "أهلاً سارة! يبدو أنها مرّت سريعاً، لكنها كانت ستة أسابيع.",
+   "bytes": 32877
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "pt-a2-day30-s03",
+   "speaker": "S",
+   "pt": "Vamos tomar um café e conversar sobre tudo o que aprendemos.",
+   "ar": "لنأخذ قهوة ونتكلم عن كل ما تعلّمناه.",
+   "bytes": 30189
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "pt-a2-day30-s04",
+   "speaker": "A",
+   "pt": "Boa ideia. Eu comecei a estudar português em julho.",
+   "ar": "فكرة جيدة. بدأت دراسة البرتغالية في يوليو.",
+   "bytes": 31725
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "pt-a2-day30-s05",
+   "speaker": "S",
+   "pt": "E o que você fez na semana passada?",
+   "ar": "وماذا فعلت الأسبوع الماضي؟",
+   "bytes": 21165
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "pt-a2-day30-s06",
+   "speaker": "A",
+   "pt": "Eu viajei para o interior e visitei a minha avó.",
+   "ar": "سافرت إلى الداخل وزارت جدّتي.",
+   "bytes": 26925
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "pt-a2-day30-s07",
+   "speaker": "S",
+   "pt": "Que bom. Eu não viajei, mas terminei um projeto grande.",
+   "ar": "جميل. أنا لم أسافر، لكنني أنهيت مشروعاً كبيراً.",
+   "bytes": 34221
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "pt-a2-day30-s08",
+   "speaker": "A",
+   "pt": "Você já entregou tudo?",
+   "ar": "هل سلّمت كل شيء؟",
+   "bytes": 13101
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "pt-a2-day30-s09",
+   "speaker": "S",
+   "pt": "Já. Na sexta eu entreguei o último relatório.",
+   "ar": "نعم. يوم الجمعة سلّمت التقرير الأخير.",
+   "bytes": 29613
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "pt-a2-day30-s10",
+   "speaker": "A",
+   "pt": "E como era a sua rotina antes do curso?",
+   "ar": "وكيف كانت روتينك قبل الدورة؟",
+   "bytes": 25581
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "pt-a2-day30-s11",
+   "speaker": "S",
+   "pt": "Antes eu trabalhava até tarde e não estudava nada.",
+   "ar": "قبل ذلك كنت أعمل حتى وقت متأخر ولم أدرس شيئاً.",
+   "bytes": 30189
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "pt-a2-day30-s12",
+   "speaker": "A",
+   "pt": "Eu também. Antes eu acordava tarde e perdia o ônibus.",
+   "ar": "وأنا أيضاً. قبل ذلك كنت أستيقظ متأخراً وأفوّت الحافلة.",
+   "bytes": 37293
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "pt-a2-day30-s13",
+   "speaker": "S",
+   "pt": "Me conta uma história do seu primeiro dia de aula.",
+   "ar": "احكِ لي قصة أول يوم لك في الدرس.",
+   "bytes": 26157
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "pt-a2-day30-s14",
+   "speaker": "A",
+   "pt": "No primeiro dia eu cheguei atrasado e sentei no lugar errado.",
+   "ar": "في اليوم الأول وصلت متأخراً وجلست في المكان الخطأ.",
+   "bytes": 37293
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "pt-a2-day30-s15",
+   "speaker": "S",
+   "pt": "E a professora, o que ela disse?",
+   "ar": "وماذا قالت المدرّسة؟",
+   "bytes": 15405
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "pt-a2-day30-s16",
+   "speaker": "A",
+   "pt": "Ela riu e disse que todo mundo faz isso na primeira semana.",
+   "ar": "ضحكت وقالت إن الجميع يفعل ذلك في الأسبوع الأول.",
+   "bytes": 31341
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "pt-a2-day30-s17",
+   "speaker": "S",
+   "pt": "Você já tinha estudado outra língua antes?",
+   "ar": "هل درست لغة أخرى من قبل؟",
+   "bytes": 21741
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "pt-a2-day30-s18",
+   "speaker": "A",
+   "pt": "Já, eu estudei inglês por muitos anos, mas nunca falei bem.",
+   "ar": "نعم، درست الإنجليزية سنوات كثيرة، لكنني لم أتحدث جيداً قط.",
+   "bytes": 43053
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "pt-a2-day30-s19",
+   "speaker": "S",
+   "pt": "Eu nunca tinha estudado uma língua tão parecida com o espanhol.",
+   "ar": "لم أدرس من قبل لغة قريبة إلى هذا الحد من الإسبانية.",
+   "bytes": 38445
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "pt-a2-day30-s20",
+   "speaker": "A",
+   "pt": "Você já foi ao Brasil alguma vez?",
+   "ar": "هل ذهبت إلى البرازيل مرة؟",
+   "bytes": 19245
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "pt-a2-day30-s21",
+   "speaker": "S",
+   "pt": "Nunca fui, mas sempre quis conhecer o Rio.",
+   "ar": "لم أذهب قط، لكنني أردت دائماً أن أعرف ريو.",
+   "bytes": 21549
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "pt-a2-day30-s22",
+   "speaker": "A",
+   "pt": "Eu fui uma vez, quando era criança.",
+   "ar": "ذهبت مرة، عندما كنت طفلاً.",
+   "bytes": 19821
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "pt-a2-day30-s23",
+   "speaker": "S",
+   "pt": "E você lembra de alguma coisa de lá?",
+   "ar": "وهل تتذكر شيئاً من هناك؟",
+   "bytes": 17709
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "pt-a2-day30-s24",
+   "speaker": "A",
+   "pt": "Lembro da praia e do barulho do mercado de manhã.",
+   "ar": "أتذكر الشاطئ وضجيج السوق في الصباح.",
+   "bytes": 34413
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "pt-a2-day30-s25",
+   "speaker": "S",
+   "pt": "Que memória boa. E quais são os seus planos agora?",
+   "ar": "يا لها من ذكرى جميلة. وما خططك الآن؟",
+   "bytes": 34797
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "pt-a2-day30-s26",
+   "speaker": "A",
+   "pt": "Eu vou continuar no nível B1 no mês que vem.",
+   "ar": "سأواصل في المستوى B1 الشهر القادم.",
+   "bytes": 24621
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "pt-a2-day30-s27",
+   "speaker": "S",
+   "pt": "Eu também vou me inscrever, se ainda tiver vaga.",
+   "ar": "سأسجّل أنا أيضاً، إن كان هناك مكان بعد.",
+   "bytes": 26157
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "pt-a2-day30-s28",
+   "speaker": "A",
+   "pt": "Vou perguntar na secretaria amanhã.",
+   "ar": "سأسأل في الإدارة غداً.",
+   "bytes": 17133
+  },
+  {
+   "line": 29,
+   "file": "day30-line029.mp3",
+   "sentence_id": "pt-a2-day30-s29",
+   "speaker": "S",
+   "pt": "Você pode me avisar quando souber?",
+   "ar": "هل يمكنك أن تخبرني عندما تعرف؟",
+   "bytes": 16557
+  },
+  {
+   "line": 30,
+   "file": "day30-line030.mp3",
+   "sentence_id": "pt-a2-day30-s30",
+   "speaker": "A",
+   "pt": "Claro, te mando uma mensagem na hora.",
+   "ar": "بالطبع، سأرسل لك رسالة فوراً.",
+   "bytes": 21165
+  },
+  {
+   "line": 31,
+   "file": "day30-line031.mp3",
+   "sentence_id": "pt-a2-day30-s31",
+   "speaker": "S",
+   "pt": "Obrigada. E no sábado, você vai à festa da turma?",
+   "ar": "شكراً. ويوم السبت، هل ستذهب إلى حفلة الصف؟",
+   "bytes": 31725
+  },
+  {
+   "line": 32,
+   "file": "day30-line032.mp3",
+   "sentence_id": "pt-a2-day30-s32",
+   "speaker": "A",
+   "pt": "Vou sim, mas preciso sair cedo.",
+   "ar": "نعم سأذهب، لكنني أحتاج إلى المغادرة مبكراً.",
+   "bytes": 21741
+  },
+  {
+   "line": 33,
+   "file": "day30-line033.mp3",
+   "sentence_id": "pt-a2-day30-s33",
+   "speaker": "S",
+   "pt": "Sair cedo por quê? A festa é uma vez só.",
+   "ar": "لماذا المغادرة مبكراً؟ الحفلة مرة واحدة فقط.",
+   "bytes": 24429
+  },
+  {
+   "line": 34,
+   "file": "day30-line034.mp3",
+   "sentence_id": "pt-a2-day30-s34",
+   "speaker": "A",
+   "pt": "Porque no domingo eu tenho um compromisso de família.",
+   "ar": "لأن لديّ التزاماً عائلياً يوم الأحد.",
+   "bytes": 27309
+  },
+  {
+   "line": 35,
+   "file": "day30-line035.mp3",
+   "sentence_id": "pt-a2-day30-s35",
+   "speaker": "S",
+   "pt": "Entendi. Você pode levar alguém com você?",
+   "ar": "فهمت. هل يمكنك أن تأخذ معك أحداً؟",
+   "bytes": 27117
+  },
+  {
+   "line": 36,
+   "file": "day30-line036.mp3",
+   "sentence_id": "pt-a2-day30-s36",
+   "speaker": "A",
+   "pt": "Posso levar a minha irmã, se ela quiser.",
+   "ar": "يمكنني أن آخذ أختي، إن أرادت.",
+   "bytes": 14253
+  },
+  {
+   "line": 37,
+   "file": "day30-line037.mp3",
+   "sentence_id": "pt-a2-day30-s37",
+   "speaker": "S",
+   "pt": "Ótimo, porque eu vou sozinha.",
+   "ar": "ممتاز، لأنني سأذهب وحدي.",
+   "bytes": 18669
+  },
+  {
+   "line": 38,
+   "file": "day30-line038.mp3",
+   "sentence_id": "pt-a2-day30-s38",
+   "speaker": "A",
+   "pt": "Então senta com a gente, não fica sozinha.",
+   "ar": "إذن اجلسي معنا، لا تبقَي وحدك.",
+   "bytes": 21741
+  },
+  {
+   "line": 39,
+   "file": "day30-line039.mp3",
+   "sentence_id": "pt-a2-day30-s39",
+   "speaker": "S",
+   "pt": "Combinado. Você pode me buscar na estação?",
+   "ar": "اتفقنا. هل يمكنك أن تمرّ عليّ في المحطة؟",
+   "bytes": 27309
+  },
+  {
+   "line": 40,
+   "file": "day30-line040.mp3",
+   "sentence_id": "pt-a2-day30-s40",
+   "speaker": "A",
+   "pt": "Posso, sim. A que horas chega o seu trem?",
+   "ar": "نعم، يمكنني. في أي ساعة يصل قطارك؟",
+   "bytes": 23085
+  },
+  {
+   "line": 41,
+   "file": "day30-line041.mp3",
+   "sentence_id": "pt-a2-day30-s41",
+   "speaker": "S",
+   "pt": "Às sete e vinte, na plataforma dois.",
+   "ar": "في السابعة وعشرين، على الرصيف الثاني.",
+   "bytes": 26349
+  },
+  {
+   "line": 42,
+   "file": "day30-line042.mp3",
+   "sentence_id": "pt-a2-day30-s42",
+   "speaker": "A",
+   "pt": "Eu estarei lá às sete. Me manda uma mensagem quando embarcar.",
+   "ar": "سأكون هناك في السابعة. أرسلي لي رسالة عند الصعود.",
+   "bytes": 29613
+  },
+  {
+   "line": 43,
+   "file": "day30-line043.mp3",
+   "sentence_id": "pt-a2-day30-s43",
+   "speaker": "S",
+   "pt": "Senta aqui, essa mesa é mais tranquila.",
+   "ar": "اجلس هنا، هذه الطاولة أهدأ.",
+   "bytes": 21933
+  },
+  {
+   "line": 44,
+   "file": "day30-line044.mp3",
+   "sentence_id": "pt-a2-day30-s44",
+   "speaker": "A",
+   "pt": "Obrigado. Você já pediu?",
+   "ar": "شكراً. هل طلبتِ بالفعل؟",
+   "bytes": 17517
+  },
+  {
+   "line": 45,
+   "file": "day30-line045.mp3",
+   "sentence_id": "pt-a2-day30-s45",
+   "speaker": "S",
+   "pt": "Ainda não. Eu prefiro café com leite.",
+   "ar": "ليس بعد. أفضّل القهوة بالحليب.",
+   "bytes": 24045
+  },
+  {
+   "line": 46,
+   "file": "day30-line046.mp3",
+   "sentence_id": "pt-a2-day30-s46",
+   "speaker": "A",
+   "pt": "Eu vou querer um suco de laranja, por favor.",
+   "ar": "أريد عصير برتقال، من فضلك.",
+   "bytes": 22893
+  },
+  {
+   "line": 47,
+   "file": "day30-line047.mp3",
+   "sentence_id": "pt-a2-day30-s47",
+   "speaker": "S",
+   "pt": "Você gosta de doce? O bolo daqui é muito bom.",
+   "ar": "هل تحبّ الحلو؟ الكعكة هنا جيدة جداً.",
+   "bytes": 29037
+  },
+  {
+   "line": 48,
+   "file": "day30-line048.mp3",
+   "sentence_id": "pt-a2-day30-s48",
+   "speaker": "A",
+   "pt": "Eu adoro, mas estou tentando comer menos açúcar.",
+   "ar": "أعشقها، لكنني أحاول أن آكل سكراً أقل.",
+   "bytes": 29997
+  },
+  {
+   "line": 49,
+   "file": "day30-line049.mp3",
+   "sentence_id": "pt-a2-day30-s49",
+   "speaker": "S",
+   "pt": "Se eu fosse você, provava só um pedaço.",
+   "ar": "لو كنت مكانك، لتذوّقت قطعة واحدة فقط.",
+   "bytes": 20781
+  },
+  {
+   "line": 50,
+   "file": "day30-line050.mp3",
+   "sentence_id": "pt-a2-day30-s50",
+   "speaker": "A",
+   "pt": "Você tem razão. Um pedaço pequeno não faz mal.",
+   "ar": "معك حق. قطعة صغيرة لا تؤذي.",
+   "bytes": 23469
+  },
+  {
+   "line": 51,
+   "file": "day30-line051.mp3",
+   "sentence_id": "pt-a2-day30-s51",
+   "speaker": "S",
+   "pt": "Você deveria experimentar o pão de queijo também.",
+   "ar": "عليك أن تجرّب خبز الجبن أيضاً.",
+   "bytes": 25005
+  },
+  {
+   "line": 52,
+   "file": "day30-line052.mp3",
+   "sentence_id": "pt-a2-day30-s52",
+   "speaker": "A",
+   "pt": "Vou pedir um. Me empresta o cardápio?",
+   "ar": "سأطلب واحداً. هل تعطيني قائمة الطعام؟",
+   "bytes": 21357
+  },
+  {
+   "line": 53,
+   "file": "day30-line053.mp3",
+   "sentence_id": "pt-a2-day30-s53",
+   "speaker": "S",
+   "pt": "Está aqui. E a conta, a gente divide.",
+   "ar": "ها هي. والحساب، نتقاسمه.",
+   "bytes": 22701
+  },
+  {
+   "line": 54,
+   "file": "day30-line054.mp3",
+   "sentence_id": "pt-a2-day30-s54",
+   "speaker": "A",
+   "pt": "Não precisa, hoje eu pago.",
+   "ar": "لا داعي، اليوم سأدفع أنا.",
+   "bytes": 17133
+  },
+  {
+   "line": 55,
+   "file": "day30-line055.mp3",
+   "sentence_id": "pt-a2-day30-s55",
+   "speaker": "S",
+   "pt": "Sério? Então obrigada.",
+   "ar": "حقاً؟ إذن شكراً.",
+   "bytes": 16173
+  },
+  {
+   "line": 56,
+   "file": "day30-line056.mp3",
+   "sentence_id": "pt-a2-day30-s56",
+   "speaker": "A",
+   "pt": "Você viu o meu carregador? Não acho ele na mochila.",
+   "ar": "هل رأيتِ شاحني؟ لا أجده في الحقيبة.",
+   "bytes": 25965
+  },
+  {
+   "line": 57,
+   "file": "day30-line057.mp3",
+   "sentence_id": "pt-a2-day30-s57",
+   "speaker": "S",
+   "pt": "Vi sim, está na mesa, atrás do seu copo.",
+   "ar": "رأيته، إنه على الطاولة خلف كوبك.",
+   "bytes": 25197
+  },
+  {
+   "line": 58,
+   "file": "day30-line058.mp3",
+   "sentence_id": "pt-a2-day30-s58",
+   "speaker": "A",
+   "pt": "Ah, obrigado. Eu preciso carregar o celular antes de voltar.",
+   "ar": "آه، شكراً. أحتاج إلى شحن الهاتف قبل العودة.",
+   "bytes": 28653
+  },
+  {
+   "line": 59,
+   "file": "day30-line059.mp3",
+   "sentence_id": "pt-a2-day30-s59",
+   "speaker": "S",
+   "pt": "Você sempre esquece as coisas.",
+   "ar": "أنت تنسى الأشياء دائماً.",
+   "bytes": 18861
+  },
+  {
+   "line": 60,
+   "file": "day30-line060.mp3",
+   "sentence_id": "pt-a2-day30-s60",
+   "speaker": "A",
+   "pt": "Eu sei. Eu me esqueço até do guarda-chuva.",
+   "ar": "أعرف. أنسى حتى المظلة.",
+   "bytes": 24237
+  },
+  {
+   "line": 61,
+   "file": "day30-line061.mp3",
+   "sentence_id": "pt-a2-day30-s61",
+   "speaker": "S",
+   "pt": "E como você se organiza para estudar?",
+   "ar": "وكيف تنظّم نفسك للدراسة؟",
+   "bytes": 25773
+  },
+  {
+   "line": 62,
+   "file": "day30-line062.mp3",
+   "sentence_id": "pt-a2-day30-s62",
+   "speaker": "A",
+   "pt": "Eu me levanto cedo e reviso antes do café.",
+   "ar": "أنهض مبكراً وأراجع قبل القهوة.",
+   "bytes": 26349
+  },
+  {
+   "line": 63,
+   "file": "day30-line063.mp3",
+   "sentence_id": "pt-a2-day30-s63",
+   "speaker": "S",
+   "pt": "Eu estudo melhor à noite, depois do trabalho.",
+   "ar": "أدرس أفضل في الليل، بعد العمل.",
+   "bytes": 25197
+  },
+  {
+   "line": 64,
+   "file": "day30-line064.mp3",
+   "sentence_id": "pt-a2-day30-s64",
+   "speaker": "A",
+   "pt": "E você se cansa muito?",
+   "ar": "وهل تتعبين كثيراً؟",
+   "bytes": 11949
+  },
+  {
+   "line": 65,
+   "file": "day30-line065.mp3",
+   "sentence_id": "pt-a2-day30-s65",
+   "speaker": "S",
+   "pt": "Um pouco, mas eu me acostumei.",
+   "ar": "قليلاً، لكنني اعتدت.",
+   "bytes": 19437
+  },
+  {
+   "line": 66,
+   "file": "day30-line066.mp3",
+   "sentence_id": "pt-a2-day30-s66",
+   "speaker": "A",
+   "pt": "Este bairro é mais calmo do que o centro, não é?",
+   "ar": "هذا الحي أهدأ من الوسط، أليس كذلك؟",
+   "bytes": 25389
+  },
+  {
+   "line": 67,
+   "file": "day30-line067.mp3",
+   "sentence_id": "pt-a2-day30-s67",
+   "speaker": "S",
+   "pt": "Muito mais. O centro é mais barulhento e mais caro.",
+   "ar": "أكثر بكثير. الوسط أكثر ضجيجاً وأغلى.",
+   "bytes": 37485
+  },
+  {
+   "line": 68,
+   "file": "day30-line068.mp3",
+   "sentence_id": "pt-a2-day30-s68",
+   "speaker": "A",
+   "pt": "Mas lá tem mais transporte, e o metrô é rápido.",
+   "ar": "لكن المواصلات هناك أكثر، والمترو سريع.",
+   "bytes": 29421
+  },
+  {
+   "line": 69,
+   "file": "day30-line069.mp3",
+   "sentence_id": "pt-a2-day30-s69",
+   "speaker": "S",
+   "pt": "É verdade. Aqui o ônibus passa de meia em meia hora.",
+   "ar": "صحيح. هنا تمرّ الحافلة كل نصف ساعة.",
+   "bytes": 37101
+  },
+  {
+   "line": 70,
+   "file": "day30-line070.mp3",
+   "sentence_id": "pt-a2-day30-s70",
+   "speaker": "A",
+   "pt": "Você mora aqui há muito tempo?",
+   "ar": "هل تسكنين هنا منذ وقت طويل؟",
+   "bytes": 15789
+  },
+  {
+   "line": 71,
+   "file": "day30-line071.mp3",
+   "sentence_id": "pt-a2-day30-s71",
+   "speaker": "S",
+   "pt": "Há cinco anos. Antes eu morava longe do trabalho.",
+   "ar": "منذ خمس سنوات. قبل ذلك كنت أسكن بعيداً عن العمل.",
+   "bytes": 30189
+  },
+  {
+   "line": 72,
+   "file": "day30-line072.mp3",
+   "sentence_id": "pt-a2-day30-s72",
+   "speaker": "A",
+   "pt": "E a sua família mora perto?",
+   "ar": "وعائلتك تسكن قريباً؟",
+   "bytes": 14061
+  },
+  {
+   "line": 73,
+   "file": "day30-line073.mp3",
+   "sentence_id": "pt-a2-day30-s73",
+   "speaker": "S",
+   "pt": "A minha mãe mora a duas ruas daqui. A gente se fala todo dia.",
+   "ar": "أمي تسكن على بعد شارعين. نتكلم كل يوم.",
+   "bytes": 37869
+  },
+  {
+   "line": 74,
+   "file": "day30-line074.mp3",
+   "sentence_id": "pt-a2-day30-s74",
+   "speaker": "A",
+   "pt": "Que bom. A minha família está toda no interior.",
+   "ar": "جميل. عائلتي كلها في الداخل.",
+   "bytes": 29805
+  },
+  {
+   "line": 75,
+   "file": "day30-line075.mp3",
+   "sentence_id": "pt-a2-day30-s75",
+   "speaker": "S",
+   "pt": "Você sente falta?",
+   "ar": "هل تشتاق إليهم؟",
+   "bytes": 12525
+  },
+  {
+   "line": 76,
+   "file": "day30-line076.mp3",
+   "sentence_id": "pt-a2-day30-s76",
+   "speaker": "A",
+   "pt": "Sinto, principalmente nos fins de semana.",
+   "ar": "أشتاق، خاصة في عطلات نهاية الأسبوع.",
+   "bytes": 22125
+  },
+  {
+   "line": 77,
+   "file": "day30-line077.mp3",
+   "sentence_id": "pt-a2-day30-s77",
+   "speaker": "S",
+   "pt": "Você deveria ligar mais para eles.",
+   "ar": "عليك أن تتصل بهم أكثر.",
+   "bytes": 16749
+  },
+  {
+   "line": 78,
+   "file": "day30-line078.mp3",
+   "sentence_id": "pt-a2-day30-s78",
+   "speaker": "A",
+   "pt": "Eu ligo, mas sempre falo pouco.",
+   "ar": "أتصل، لكنني أتكلم قليلاً دائماً.",
+   "bytes": 20205
+  },
+  {
+   "line": 79,
+   "file": "day30-line079.mp3",
+   "sentence_id": "pt-a2-day30-s79",
+   "speaker": "S",
+   "pt": "Eu também era assim. Depois a gente se acostuma a conversar mais.",
+   "ar": "كنت كذلك أيضاً. بعد ذلك يعتاد المرء على الكلام أكثر.",
+   "bytes": 39405
+  },
+  {
+   "line": 80,
+   "file": "day30-line080.mp3",
+   "sentence_id": "pt-a2-day30-s80",
+   "speaker": "A",
+   "pt": "Vou tentar. E o seu irmão, como ele está?",
+   "ar": "سأحاول. وأخوك، كيف حاله؟",
+   "bytes": 25965
+  },
+  {
+   "line": 81,
+   "file": "day30-line081.mp3",
+   "sentence_id": "pt-a2-day30-s81",
+   "speaker": "S",
+   "pt": "Ele está bem, trabalhando muito. Ele se casou em maio.",
+   "ar": "إنه بخير، يعمل كثيراً. تزوّج في مايو.",
+   "bytes": 32109
+  },
+  {
+   "line": 82,
+   "file": "day30-line082.mp3",
+   "sentence_id": "pt-a2-day30-s82",
+   "speaker": "A",
+   "pt": "Que legal! Eu não sabia.",
+   "ar": "جميل! لم أكن أعرف.",
+   "bytes": 13101
+  },
+  {
+   "line": 83,
+   "file": "day30-line083.mp3",
+   "sentence_id": "pt-a2-day30-s83",
+   "speaker": "S",
+   "pt": "Foi uma festa pequena, só a família.",
+   "ar": "كان حفلاً صغيراً، العائلة فقط.",
+   "bytes": 22125
+  },
+  {
+   "line": 84,
+   "file": "day30-line084.mp3",
+   "sentence_id": "pt-a2-day30-s84",
+   "speaker": "A",
+   "pt": "Mesmo assim, deve ter sido bonita.",
+   "ar": "رغم ذلك، لا بد أنه كان جميلاً.",
+   "bytes": 22125
+  },
+  {
+   "line": 85,
+   "file": "day30-line085.mp3",
+   "sentence_id": "pt-a2-day30-s85",
+   "speaker": "S",
+   "pt": "Vamos caminhar um pouco antes de voltar?",
+   "ar": "هل نمشي قليلاً قبل العودة؟",
+   "bytes": 17709
+  },
+  {
+   "line": 86,
+   "file": "day30-line086.mp3",
+   "sentence_id": "pt-a2-day30-s86",
+   "speaker": "A",
+   "pt": "Vamos. Eu preciso passar no mercado também.",
+   "ar": "لنمشِ. أحتاج أيضاً إلى المرور على السوق.",
+   "bytes": 24045
+  },
+  {
+   "line": 87,
+   "file": "day30-line087.mp3",
+   "sentence_id": "pt-a2-day30-s87",
+   "speaker": "S",
+   "pt": "Você está procurando apartamento, não é?",
+   "ar": "أنت تبحث عن شقة، أليس كذلك؟",
+   "bytes": 16749
+  },
+  {
+   "line": 88,
+   "file": "day30-line088.mp3",
+   "sentence_id": "pt-a2-day30-s88",
+   "speaker": "A",
+   "pt": "Estou. O meu contrato termina em março.",
+   "ar": "نعم. عقدي ينتهي في مارس.",
+   "bytes": 22893
+  },
+  {
+   "line": 89,
+   "file": "day30-line089.mp3",
+   "sentence_id": "pt-a2-day30-s89",
+   "speaker": "S",
+   "pt": "E o aluguel, está caro?",
+   "ar": "والإيجار، هل هو غالٍ؟",
+   "bytes": 15213
+  },
+  {
+   "line": 90,
+   "file": "day30-line090.mp3",
+   "sentence_id": "pt-a2-day30-s90",
+   "speaker": "A",
+   "pt": "Muito. Eu pago quase metade do meu salário.",
+   "ar": "جداً. أدفع تقريباً نصف راتبي.",
+   "bytes": 29229
+  },
+  {
+   "line": 91,
+   "file": "day30-line091.mp3",
+   "sentence_id": "pt-a2-day30-s91",
+   "speaker": "S",
+   "pt": "Você já viu algum anúncio bom?",
+   "ar": "هل رأيت إعلاناً جيداً؟",
+   "bytes": 18285
+  },
+  {
+   "line": 92,
+   "file": "day30-line092.mp3",
+   "sentence_id": "pt-a2-day30-s92",
+   "speaker": "A",
+   "pt": "Vi um com dois quartos e uma varanda, mas o depósito é alto.",
+   "ar": "رأيت واحداً بغرفتين وشرفة، لكن التأمين مرتفع.",
+   "bytes": 35949
+  },
+  {
+   "line": 93,
+   "file": "day30-line093.mp3",
+   "sentence_id": "pt-a2-day30-s93",
+   "speaker": "S",
+   "pt": "Quanto é o depósito?",
+   "ar": "كم التأمين؟",
+   "bytes": 14445
+  },
+  {
+   "line": 94,
+   "file": "day30-line094.mp3",
+   "sentence_id": "pt-a2-day30-s94",
+   "speaker": "A",
+   "pt": "Dois meses de aluguel, mais a primeira mensalidade.",
+   "ar": "إيجار شهرين، زائد الدفعة الأولى.",
+   "bytes": 28653
+  },
+  {
+   "line": 95,
+   "file": "day30-line095.mp3",
+   "sentence_id": "pt-a2-day30-s95",
+   "speaker": "S",
+   "pt": "Se eu fosse você, tentava negociar.",
+   "ar": "لو كنت مكانك، لحاولت التفاوض.",
+   "bytes": 17517
+  },
+  {
+   "line": 96,
+   "file": "day30-line096.mp3",
+   "sentence_id": "pt-a2-day30-s96",
+   "speaker": "A",
+   "pt": "Vou tentar. O dono pareceu razoável.",
+   "ar": "سأحاول. بدا المالك معقولاً.",
+   "bytes": 25581
+  },
+  {
+   "line": 97,
+   "file": "day30-line097.mp3",
+   "sentence_id": "pt-a2-day30-s97",
+   "speaker": "S",
+   "pt": "E aquele problema da torneira, resolveu?",
+   "ar": "وذلك الصنبور، هل حُلّ الأمر؟",
+   "bytes": 20589
+  },
+  {
+   "line": 98,
+   "file": "day30-line098.mp3",
+   "sentence_id": "pt-a2-day30-s98",
+   "speaker": "A",
+   "pt": "Resolveu. O técnico veio ontem e trocou a peça.",
+   "ar": "حُلّ. جاء الفني أمس وبدّل القطعة.",
+   "bytes": 29997
+  },
+  {
+   "line": 99,
+   "file": "day30-line099.mp3",
+   "sentence_id": "pt-a2-day30-s99",
+   "speaker": "S",
+   "pt": "Que bom. Agora, o que você precisa comprar no mercado?",
+   "ar": "جميل. والآن، ماذا تحتاج أن تشتري من السوق؟",
+   "bytes": 34413
+  },
+  {
+   "line": 100,
+   "file": "day30-line100.mp3",
+   "sentence_id": "pt-a2-day30-s100",
+   "speaker": "A",
+   "pt": "Preciso comprar arroz, café e sabão.",
+   "ar": "أحتاج إلى شراء أرز وقهوة وصابون.",
+   "bytes": 29229
+  },
+  {
+   "line": 101,
+   "file": "day30-line101.mp3",
+   "sentence_id": "pt-a2-day30-s101",
+   "speaker": "S",
+   "pt": "Eu também quero trocar uma camisa que comprei errada.",
+   "ar": "أنا أيضاً أريد استبدال قميص اشتريته بالخطأ.",
+   "bytes": 24429
+  },
+  {
+   "line": 102,
+   "file": "day30-line102.mp3",
+   "sentence_id": "pt-a2-day30-s102",
+   "speaker": "A",
+   "pt": "Comprou o tamanho errado?",
+   "ar": "اشتريتِ مقاساً خاطئاً؟",
+   "bytes": 11565
+  },
+  {
+   "line": 103,
+   "file": "day30-line103.mp3",
+   "sentence_id": "pt-a2-day30-s103",
+   "speaker": "S",
+   "pt": "Comprei. Vou pedir para trocar por um maior.",
+   "ar": "نعم. سأطلب استبداله بواحد أكبر.",
+   "bytes": 25389
+  },
+  {
+   "line": 104,
+   "file": "day30-line104.mp3",
+   "sentence_id": "pt-a2-day30-s104",
+   "speaker": "A",
+   "pt": "Você tem o recibo?",
+   "ar": "هل لديك الفاتورة؟",
+   "bytes": 10029
+  },
+  {
+   "line": 105,
+   "file": "day30-line105.mp3",
+   "sentence_id": "pt-a2-day30-s105",
+   "speaker": "S",
+   "pt": "Tenho, está na carteira.",
+   "ar": "نعم، إنها في المحفظة.",
+   "bytes": 13101
+  },
+  {
+   "line": 106,
+   "file": "day30-line106.mp3",
+   "sentence_id": "pt-a2-day30-s106",
+   "speaker": "A",
+   "pt": "Então não tem problema. O prazo é de trinta dias.",
+   "ar": "إذن لا مشكلة. المدة ثلاثون يوماً.",
+   "bytes": 28461
+  },
+  {
+   "line": 107,
+   "file": "day30-line107.mp3",
+   "sentence_id": "pt-a2-day30-s107",
+   "speaker": "S",
+   "pt": "Ainda bem. E o banco, você conseguiu resolver?",
+   "ar": "حسن. والبنك، هل استطعت حلّ الأمر؟",
+   "bytes": 29805
+  },
+  {
+   "line": 108,
+   "file": "day30-line108.mp3",
+   "sentence_id": "pt-a2-day30-s108",
+   "speaker": "A",
+   "pt": "Consegui. O cartão novo já chegou.",
+   "ar": "نعم. البطاقة الجديدة وصلت.",
+   "bytes": 19053
+  },
+  {
+   "line": 109,
+   "file": "day30-line109.mp3",
+   "sentence_id": "pt-a2-day30-s109",
+   "speaker": "S",
+   "pt": "E a fatura, vence quando?",
+   "ar": "والفاتورة، متى تستحق؟",
+   "bytes": 19821
+  },
+  {
+   "line": 110,
+   "file": "day30-line110.mp3",
+   "sentence_id": "pt-a2-day30-s110",
+   "speaker": "A",
+   "pt": "No dia dez. Eu já paguei este mês.",
+   "ar": "في اليوم العاشر. دفعت هذا الشهر بالفعل.",
+   "bytes": 21357
+  },
+  {
+   "line": 111,
+   "file": "day30-line111.mp3",
+   "sentence_id": "pt-a2-day30-s111",
+   "speaker": "S",
+   "pt": "Você paga tudo por aplicativo?",
+   "ar": "هل تدفع كل شيء عبر التطبيق؟",
+   "bytes": 20205
+  },
+  {
+   "line": 112,
+   "file": "day30-line112.mp3",
+   "sentence_id": "pt-a2-day30-s112",
+   "speaker": "A",
+   "pt": "Quase tudo. Só o aluguel eu pago por transferência.",
+   "ar": "تقريباً كل شيء. الإيجار فقط أدفعه بتحويل.",
+   "bytes": 31917
+  },
+  {
+   "line": 113,
+   "file": "day30-line113.mp3",
+   "sentence_id": "pt-a2-day30-s113",
+   "speaker": "S",
+   "pt": "E no trabalho, como estão as coisas?",
+   "ar": "وفي العمل، كيف الأمور؟",
+   "bytes": 21933
+  },
+  {
+   "line": 114,
+   "file": "day30-line114.mp3",
+   "sentence_id": "pt-a2-day30-s114",
+   "speaker": "A",
+   "pt": "Corridas. Temos uma reunião na quinta.",
+   "ar": "مزدحمة. لدينا اجتماع يوم الخميس.",
+   "bytes": 24237
+  },
+  {
+   "line": 115,
+   "file": "day30-line115.mp3",
+   "sentence_id": "pt-a2-day30-s115",
+   "speaker": "S",
+   "pt": "Sobre o quê?",
+   "ar": "عن ماذا؟",
+   "bytes": 6573
+  },
+  {
+   "line": 116,
+   "file": "day30-line116.mp3",
+   "sentence_id": "pt-a2-day30-s116",
+   "speaker": "A",
+   "pt": "Sobre o projeto novo. A chefe quer tudo pronto na sexta.",
+   "ar": "عن المشروع الجديد. المديرة تريد كل شيء جاهزاً يوم الجمعة.",
+   "bytes": 32877
+  },
+  {
+   "line": 117,
+   "file": "day30-line117.mp3",
+   "sentence_id": "pt-a2-day30-s117",
+   "speaker": "S",
+   "pt": "Você vai conseguir?",
+   "ar": "هل ستنجح؟",
+   "bytes": 10221
+  },
+  {
+   "line": 118,
+   "file": "day30-line118.mp3",
+   "sentence_id": "pt-a2-day30-s118",
+   "speaker": "A",
+   "pt": "Vou, se eu não perder tempo com mensagens.",
+   "ar": "سأنجح، إن لم أُضِع الوقت في الرسائل.",
+   "bytes": 25197
+  },
+  {
+   "line": 119,
+   "file": "day30-line119.mp3",
+   "sentence_id": "pt-a2-day30-s119",
+   "speaker": "S",
+   "pt": "Eu também tenho uma prova na terça.",
+   "ar": "أنا أيضاً لديّ امتحان يوم الثلاثاء.",
+   "bytes": 18477
+  },
+  {
+   "line": 120,
+   "file": "day30-line120.mp3",
+   "sentence_id": "pt-a2-day30-s120",
+   "speaker": "A",
+   "pt": "Você já revisou tudo?",
+   "ar": "هل راجعتِ كل شيء؟",
+   "bytes": 12909
+  },
+  {
+   "line": 121,
+   "file": "day30-line121.mp3",
+   "sentence_id": "pt-a2-day30-s121",
+   "speaker": "S",
+   "pt": "Quase. Falta revisar os verbos irregulares.",
+   "ar": "تقريباً. بقي مراجعة الأفعال الشاذة.",
+   "bytes": 28077
+  },
+  {
+   "line": 122,
+   "file": "day30-line122.mp3",
+   "sentence_id": "pt-a2-day30-s122",
+   "speaker": "A",
+   "pt": "Se precisar, eu te explico. Eu estudei isso semana passada.",
+   "ar": "إن احتجت، سأشرح لك. درست ذلك الأسبوع الماضي.",
+   "bytes": 27885
+  },
+  {
+   "line": 123,
+   "file": "day30-line123.mp3",
+   "sentence_id": "pt-a2-day30-s123",
+   "speaker": "S",
+   "pt": "Obrigada. E a sua garganta, melhorou?",
+   "ar": "شكراً. وحلقك، هل تحسّن؟",
+   "bytes": 25965
+  },
+  {
+   "line": 124,
+   "file": "day30-line124.mp3",
+   "sentence_id": "pt-a2-day30-s124",
+   "speaker": "A",
+   "pt": "Melhorou. Eu tomei o remédio por cinco dias.",
+   "ar": "تحسّن. أخذت الدواء خمسة أيام.",
+   "bytes": 25773
+  },
+  {
+   "line": 125,
+   "file": "day30-line125.mp3",
+   "sentence_id": "pt-a2-day30-s125",
+   "speaker": "S",
+   "pt": "Ainda está com tosse?",
+   "ar": "هل ما زال عندك كحّة؟",
+   "bytes": 11373
+  },
+  {
+   "line": 126,
+   "file": "day30-line126.mp3",
+   "sentence_id": "pt-a2-day30-s126",
+   "speaker": "A",
+   "pt": "Um pouco, mas o médico disse que é normal.",
+   "ar": "قليلاً، لكن الطبيب قال إن هذا طبيعي.",
+   "bytes": 22509
+  },
+  {
+   "line": 127,
+   "file": "day30-line127.mp3",
+   "sentence_id": "pt-a2-day30-s127",
+   "speaker": "S",
+   "pt": "Você vai viajar nas férias?",
+   "ar": "هل ستسافر في العطلة؟",
+   "bytes": 14445
+  },
+  {
+   "line": 128,
+   "file": "day30-line128.mp3",
+   "sentence_id": "pt-a2-day30-s128",
+   "speaker": "A",
+   "pt": "Vou. Eu comprei a passagem na semana passada.",
+   "ar": "نعم. اشتريت التذكرة الأسبوع الماضي.",
+   "bytes": 29037
+  },
+  {
+   "line": 129,
+   "file": "day30-line129.mp3",
+   "sentence_id": "pt-a2-day30-s129",
+   "speaker": "S",
+   "pt": "Para onde?",
+   "ar": "إلى أين؟",
+   "bytes": 5997
+  },
+  {
+   "line": 130,
+   "file": "day30-line130.mp3",
+   "sentence_id": "pt-a2-day30-s130",
+   "speaker": "A",
+   "pt": "Para Salvador. O voo sai às seis da manhã.",
+   "ar": "إلى سالفادور. الرحلة تنطلق في السادسة صباحاً.",
+   "bytes": 25389
+  },
+  {
+   "line": 131,
+   "file": "day30-line131.mp3",
+   "sentence_id": "pt-a2-day30-s131",
+   "speaker": "S",
+   "pt": "Tão cedo? Você vai precisar acordar de madrugada.",
+   "ar": "مبكراً إلى هذا الحد؟ ستحتاج إلى الاستيقاظ قبل الفجر.",
+   "bytes": 27693
+  },
+  {
+   "line": 132,
+   "file": "day30-line132.mp3",
+   "sentence_id": "pt-a2-day30-s132",
+   "speaker": "A",
+   "pt": "Eu sei. Já reservei o táxi para as quatro.",
+   "ar": "أعرف. حجزت سيارة الأجرة للرابعة.",
+   "bytes": 23277
+  },
+  {
+   "line": 133,
+   "file": "day30-line133.mp3",
+   "sentence_id": "pt-a2-day30-s133",
+   "speaker": "S",
+   "pt": "E a mala, já está pronta?",
+   "ar": "والحقيبة، هل هي جاهزة؟",
+   "bytes": 14637
+  },
+  {
+   "line": 134,
+   "file": "day30-line134.mp3",
+   "sentence_id": "pt-a2-day30-s134",
+   "speaker": "A",
+   "pt": "Quase. Só falta colocar os documentos.",
+   "ar": "تقريباً. بقي وضع الأوراق.",
+   "bytes": 21357
+  },
+  {
+   "line": 135,
+   "file": "day30-line135.mp3",
+   "sentence_id": "pt-a2-day30-s135",
+   "speaker": "S",
+   "pt": "Não esquece o passaporte.",
+   "ar": "لا تنسَ جواز السفر.",
+   "bytes": 15597
+  },
+  {
+   "line": 136,
+   "file": "day30-line136.mp3",
+   "sentence_id": "pt-a2-day30-s136",
+   "speaker": "A",
+   "pt": "Não esqueço. Ele fica sempre na mesma pasta.",
+   "ar": "لن أنساه. إنه دائماً في الملف نفسه.",
+   "bytes": 29805
+  },
+  {
+   "line": 137,
+   "file": "day30-line137.mp3",
+   "sentence_id": "pt-a2-day30-s137",
+   "speaker": "S",
+   "pt": "Você já conhece a cidade?",
+   "ar": "هل تعرف المدينة بالفعل؟",
+   "bytes": 14445
+  },
+  {
+   "line": 138,
+   "file": "day30-line138.mp3",
+   "sentence_id": "pt-a2-day30-s138",
+   "speaker": "A",
+   "pt": "Não, é a primeira vez. Vou ficar cinco dias.",
+   "ar": "لا، إنها المرة الأولى. سأبقى خمسة أيام.",
+   "bytes": 28269
+  },
+  {
+   "line": 139,
+   "file": "day30-line139.mp3",
+   "sentence_id": "pt-a2-day30-s139",
+   "speaker": "S",
+   "pt": "Você precisa provar o acarajé lá.",
+   "ar": "عليك أن تتذوّق الأكاراجيه هناك.",
+   "bytes": 19629
+  },
+  {
+   "line": 140,
+   "file": "day30-line140.mp3",
+   "sentence_id": "pt-a2-day30-s140",
+   "speaker": "A",
+   "pt": "Vou provar. Todo mundo fala disso.",
+   "ar": "سأتذوّقه. الجميع يتكلم عنه.",
+   "bytes": 20589
+  },
+  {
+   "line": 141,
+   "file": "day30-line141.mp3",
+   "sentence_id": "pt-a2-day30-s141",
+   "speaker": "S",
+   "pt": "E o hotel, é perto da praia?",
+   "ar": "والفندق، هل هو قريب من الشاطئ؟",
+   "bytes": 16749
+  },
+  {
+   "line": 142,
+   "file": "day30-line142.mp3",
+   "sentence_id": "pt-a2-day30-s142",
+   "speaker": "A",
+   "pt": "É, fica a duas ruas do mar.",
+   "ar": "نعم، يبعد شارعين عن البحر.",
+   "bytes": 19245
+  },
+  {
+   "line": 143,
+   "file": "day30-line143.mp3",
+   "sentence_id": "pt-a2-day30-s143",
+   "speaker": "S",
+   "pt": "Que inveja. Eu não viajo este ano.",
+   "ar": "يا للحسد. أنا لن أسافر هذا العام.",
+   "bytes": 21549
+  },
+  {
+   "line": 144,
+   "file": "day30-line144.mp3",
+   "sentence_id": "pt-a2-day30-s144",
+   "speaker": "A",
+   "pt": "Por que não?",
+   "ar": "ولماذا؟",
+   "bytes": 6957
+  },
+  {
+   "line": 145,
+   "file": "day30-line145.mp3",
+   "sentence_id": "pt-a2-day30-s145",
+   "speaker": "S",
+   "pt": "Porque estou guardando dinheiro para o curso.",
+   "ar": "لأنني أوفّر نقوداً للدورة.",
+   "bytes": 19437
+  },
+  {
+   "line": 146,
+   "file": "day30-line146.mp3",
+   "sentence_id": "pt-a2-day30-s146",
+   "speaker": "A",
+   "pt": "Faz sentido. Depois você viaja com calma.",
+   "ar": "منطقي. بعد ذلك ستسافرين بهدوء.",
+   "bytes": 24237
+  },
+  {
+   "line": 147,
+   "file": "day30-line147.mp3",
+   "sentence_id": "pt-a2-day30-s147",
+   "speaker": "S",
+   "pt": "Você vai levar a câmera?",
+   "ar": "هل ستأخذ الكاميرا؟",
+   "bytes": 11373
+  },
+  {
+   "line": 148,
+   "file": "day30-line148.mp3",
+   "sentence_id": "pt-a2-day30-s148",
+   "speaker": "A",
+   "pt": "Vou levar só o celular. Ele tira fotos melhores.",
+   "ar": "سآخذ الهاتف فقط. يلتقط صوراً أفضل.",
+   "bytes": 30957
+  },
+  {
+   "line": 149,
+   "file": "day30-line149.mp3",
+   "sentence_id": "pt-a2-day30-s149",
+   "speaker": "S",
+   "pt": "E a previsão do tempo, está boa?",
+   "ar": "ونشرة الطقس، هل هي جيدة؟",
+   "bytes": 19821
+  },
+  {
+   "line": 150,
+   "file": "day30-line150.mp3",
+   "sentence_id": "pt-a2-day30-s150",
+   "speaker": "A",
+   "pt": "Dizem que vai fazer sol todos os dias.",
+   "ar": "يقولون إن الشمس ستشرق كل يوم.",
+   "bytes": 23661
+  },
+  {
+   "line": 151,
+   "file": "day30-line151.mp3",
+   "sentence_id": "pt-a2-day30-s151",
+   "speaker": "S",
+   "pt": "Que sorte. Aqui vai chover a semana toda.",
+   "ar": "يا للحظ. هنا ستمطر الأسبوع كله.",
+   "bytes": 30189
+  },
+  {
+   "line": 152,
+   "file": "day30-line152.mp3",
+   "sentence_id": "pt-a2-day30-s152",
+   "speaker": "A",
+   "pt": "Eu mando fotos para você.",
+   "ar": "سأرسل لك صوراً.",
+   "bytes": 14829
+  },
+  {
+   "line": 153,
+   "file": "day30-line153.mp3",
+   "sentence_id": "pt-a2-day30-s153",
+   "speaker": "S",
+   "pt": "Manda! E me conta o que você comer.",
+   "ar": "أرسل! وأخبرني بما تأكل.",
+   "bytes": 22125
+  },
+  {
+   "line": 154,
+   "file": "day30-line154.mp3",
+   "sentence_id": "pt-a2-day30-s154",
+   "speaker": "A",
+   "pt": "Pode deixar. Eu vou anotar tudo.",
+   "ar": "اتركي الأمر لي. سأدوّن كل شيء.",
+   "bytes": 20589
+  },
+  {
+   "line": 155,
+   "file": "day30-line155.mp3",
+   "sentence_id": "pt-a2-day30-s155",
+   "speaker": "S",
+   "pt": "Você viu a série que eu te falei?",
+   "ar": "هل رأيت المسلسل الذي أخبرتك عنه؟",
+   "bytes": 13485
+  },
+  {
+   "line": 156,
+   "file": "day30-line156.mp3",
+   "sentence_id": "pt-a2-day30-s156",
+   "speaker": "A",
+   "pt": "Vi dois episódios. É boa mesmo.",
+   "ar": "رأيت حلقتين. إنه جيد فعلاً.",
+   "bytes": 24621
+  },
+  {
+   "line": 157,
+   "file": "day30-line157.mp3",
+   "sentence_id": "pt-a2-day30-s157",
+   "speaker": "S",
+   "pt": "E a trilha sonora?",
+   "ar": "والموسيقى التصويرية؟",
+   "bytes": 12717
+  },
+  {
+   "line": 158,
+   "file": "day30-line158.mp3",
+   "sentence_id": "pt-a2-day30-s158",
+   "speaker": "A",
+   "pt": "Ótima. Eu já baixei as músicas.",
+   "ar": "رائعة. حمّلت الأغاني بالفعل.",
+   "bytes": 24045
+  },
+  {
+   "line": 159,
+   "file": "day30-line159.mp3",
+   "sentence_id": "pt-a2-day30-s159",
+   "speaker": "S",
+   "pt": "Você sempre descobre as músicas antes de mim.",
+   "ar": "أنت تكتشف الأغاني قبلي دائماً.",
+   "bytes": 23661
+  },
+  {
+   "line": 160,
+   "file": "day30-line160.mp3",
+   "sentence_id": "pt-a2-day30-s160",
+   "speaker": "A",
+   "pt": "É porque eu escuto rádio de manhã.",
+   "ar": "لأنني أسمع الراديو في الصباح.",
+   "bytes": 19821
+  },
+  {
+   "line": 161,
+   "file": "day30-line161.mp3",
+   "sentence_id": "pt-a2-day30-s161",
+   "speaker": "S",
+   "pt": "Eu escuto no ônibus, mas com fone.",
+   "ar": "أنا أسمع في الحافلة، لكن بسماعات.",
+   "bytes": 21549
+  },
+  {
+   "line": 162,
+   "file": "day30-line162.mp3",
+   "sentence_id": "pt-a2-day30-s162",
+   "speaker": "A",
+   "pt": "Cuidado com o volume alto.",
+   "ar": "انتبه من الصوت العالي.",
+   "bytes": 16749
+  },
+  {
+   "line": 163,
+   "file": "day30-line163.mp3",
+   "sentence_id": "pt-a2-day30-s163",
+   "speaker": "S",
+   "pt": "Eu sei. Meus ouvidos já reclamaram.",
+   "ar": "أعرف. أذناي اشتكتا بالفعل.",
+   "bytes": 26541
+  },
+  {
+   "line": 164,
+   "file": "day30-line164.mp3",
+   "sentence_id": "pt-a2-day30-s164",
+   "speaker": "A",
+   "pt": "Bom, eu preciso ir. O mercado fecha às oito.",
+   "ar": "حسناً، عليّ أن أذهب. السوق يغلق في الثامنة.",
+   "bytes": 24429
+  },
+  {
+   "line": 165,
+   "file": "day30-line165.mp3",
+   "sentence_id": "pt-a2-day30-s165",
+   "speaker": "S",
+   "pt": "Vai com calma. Amanhã a gente se fala.",
+   "ar": "اذهب بهدوء. غداً نتكلم.",
+   "bytes": 20973
+  },
+  {
+   "line": 166,
+   "file": "day30-line166.mp3",
+   "sentence_id": "pt-a2-day30-s166",
+   "speaker": "A",
+   "pt": "Combinado. Até amanhã!",
+   "ar": "اتفقنا. إلى الغد!",
+   "bytes": 13869
+  }
+ ]
+}
