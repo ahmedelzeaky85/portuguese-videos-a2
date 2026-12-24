@@ -1,0 +1,29 @@
+{
+  "exam": "pt-a2-final",
+  "readerPass": "read item by item by eye, all 150, before publishing",
+  "rebuilt": {
+    "why": "the served candidate failed the validator: 12 translate items drew a distractor from their own day, so the learner could answer by topic alone",
+    "fix": "make_quiz.py now builds the translate distractor pool from other days only (neighbouring days first, then the rest of the level); the file was regenerated from the builder, never patched by hand",
+    "after": "check_exam.py: 150 questions, 30 days, five per day, index-correct 150/150, correctIndex {1: 50, 2: 50, 3: 50}, no own-day distractor"
+  },
+  "translate": {
+    "read": 105,
+    "failed": 0,
+    "note": "every item's Arabic is the sentence's own shipped Arabic from the lesson, so the exam and the video say the same thing; two inherited nuances noted below, neither changed here"
+  },
+  "cloze": {
+    "read": 45,
+    "failed": 0,
+    "note": "each blank sits behind a determiner that fixes gender and number, so only the shipped word restores the sentence"
+  },
+  "notes": [
+    "pt-a2-day06-q02: 'onde vocês vão ficar' is rendered 'ستنامان' in the shipped lesson content; it reads as 'where will you two sleep'. Kept as shipped so the exam matches the video.",
+    "pt-a2-day17-q01: 'Você tem ela em tamanho maior?' is rendered with a masculine pronoun ('منه'). Kept as shipped, same reason.",
+    "cloze distractors are mechanical gender and number variants of the answer word; some are not real words, which is the A2 house style copied from the shipped Spanish quizzes. Weak distractors, not wrong items."
+  ],
+  "gates": {
+    "validator": "PASS",
+    "readerPass": "150 read, 0 failed after the rebuild",
+    "servedShape": "same keys and order as pt-b2-final, pt-c1-final and pt-c2-final"
+  }
+}
